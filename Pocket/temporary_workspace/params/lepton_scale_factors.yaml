@@ -21,6 +21,11 @@ lepton_scale_factors:
       medium: Medium
       loose: Loose
       veto: Veto
+      # cut-based IDs (Electron.cutBased: 0=fail,1=veto,2=loose,3=medium,4=tight)
+      cutBased_Veto: Veto
+      cutBased_Loose: Loose
+      cutBased_Medium: Medium
+      cutBased_Tight: Tight
 
     JSONfiles: 
       '2016_PreVFP':

@@ -21,7 +21,7 @@ object_preselection:
     pt: 38
     eta: 2.5
     iso: 0.06
-    id: mvaFall17V2Iso_WP90
+    id: cutBased_Medium  # workflow_v9 selects cutBased>=3; drives sf_ele_id -> EGM "Medium" (was mvaFall17V2Iso_WP90)
   FatJet:
     dr_lepton: 0.8
     pt: 200
