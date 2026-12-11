@@ -78,11 +78,6 @@ cd results_tables && python3 make_tables.py && python3 make_equations.py
 Both flows build the fiducial card (`make_fiducial_cards.py`, mode below) into `<cards_dir>_fid_<mode>/`, fit both cards, split the
 signal theory into shape and normalisation, and write three tables. The rabbit flow reuses the Combine fiducial card if it exists and is newer.
 
-**Current preference — acceptance uncertainty NOT included in the fiducial result.** Do not pass `--acceptance-unc` to
-`run_xsec_breakdown.sh` and keep `INCLUDE_ACCEPTANCE = False` in `results_tables/make_tables.py`: the single-POI fit has no
-in/out-of-fiducial migration treatment yet, so the acceptance uncertainty of σ_fid^pred is not propagated. (`--acceptance-unc` exists
-in the Combine script only; the rabbit copy lags, see README.md "Known gaps".)
-
 ## 3. Rabbit fits by hand (any card)
 
 ```bash

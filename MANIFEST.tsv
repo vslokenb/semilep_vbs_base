@@ -25,7 +25,7 @@ combine/python/make_hybrid_data.py	combine	hybrid	current	make_hybrid_data.py	20
 combine/python/check_hybrid_norms.py	combine	hybrid	current	check_hybrid_norms.py	2026-10-28 10:42	16327ca86d20c2ca	audit that existing hybrids were built at the CR-fit norms
 combine/python/read_cr_norms.py	combine	hybrid	current	read_cr_norms.py	2026-10-19 10:04	876cbc2197b69592	CR-fit normalisations from FitDiagnostics, one-line output
 combine/python/uncertainty_breakdown.py	combine	xsec	current	uncertainty_breakdown.py	2026-12-03 21:39	7f9f55bf6b0b44ab	scan-based uncertainty breakdown (frozen groups); --signal-nuisances, .json output; latest edit 2026-12-03
-combine/python/make_xsec_tables.py	combine	xsec	current	make_xsec_tables.py	2026-12-03 23:40	47899d2b5540c46d	mu / inclusive / fiducial tables; has --acceptance-unc / --gen-yields (2026-12-03 23:40) -- the rabbit copy lacks these
+combine/python/make_xsec_tables.py	combine	xsec	current	make_xsec_tables.py	2026-12-03 23:40	47899d2b5540c46d	mu / inclusive / fiducial tables; edited 2026-12-03 23:40, newer than the rabbit copy
 combine/python/make_fiducial_cards.py	combine	fiducial	current	make_fiducial_cards.py	2026-11-30 10:19	2698a1f25ccfcb74	fiducial card: signal-theory nuisances rescaled (shape|gen|drop)
 combine/python/make_fiducial_gen_yields.py	combine	fiducial	current	make_fiducial_gen_yields.py	2026-11-30 11:19	0345bc576c5a6a03	gen-level fiducial yields per variation -> YAML
 combine/python/merge_fd_shapes.py	combine	fit	current	merge_fd_shapes.py	2026-10-31 15:09	30e68bbf4f0d0842	merge seeded FitDiagnostics shards (toy-weighted quadrature)
@@ -55,9 +55,9 @@ rabbit/plot_loop_hybrid.sh	rabbit	plots	current	rabbit_docs/plot_loop_hybrid.sh	
 rabbit/quicklook_hybrid.sh	rabbit	driver	current	rabbit_docs/quicklook_hybrid.sh	2026-11-16 12:42	18ea158c77fc1f68	one hybrid card end to end -> one log
 rabbit/rabbit_uncertainty_breakdown.py	rabbit	xsec	current	rabbit_docs/rabbit_uncertainty_breakdown.py	2026-12-03 09:05	02e37456f756a746	fast Hessian breakdown, same rows/JSON as the Combine one
 rabbit/rabbit_breakdown_full.py	rabbit	xsec	current	rabbit_docs/rabbit_breakdown_full.py	2026-12-03 09:03	bca1ba73279ba604	likelihood-scan breakdown with rabbit
-rabbit/rabbit_make_xsec_tables.py	rabbit	xsec	current	rabbit_docs/rabbit_make_xsec_tables.py	2026-12-03 09:03	8a4d82a4a2dba587	copy of combine make_xsec_tables.py of 2026-12-03 09:03; LAGS combine/python/make_xsec_tables.py (no --acceptance-unc)
+rabbit/rabbit_make_xsec_tables.py	rabbit	xsec	current	rabbit_docs/rabbit_make_xsec_tables.py	2026-12-03 09:03	8a4d82a4a2dba587	copy of combine make_xsec_tables.py of 2026-12-03 09:03; LAGS combine/python/make_xsec_tables.py (edited later the same day)
 rabbit/rabbit_xsec_breakdown.sh	rabbit	xsec	current	rabbit_docs/rabbit_xsec_breakdown.sh	2026-12-03 09:04	3f8ae309585874fe	rabbit counterpart of run_xsec_breakdown.sh; differs from the 2026-12-03 23:40 combine version
-results_tables/make_tables.py	shared	results	current	vbs_results_tables/make_tables.py	2026-12-04 00:12	358df16b3ec33485	results_raw.txt -> CMS-style LaTeX tables + PNG; INCLUDE_ACCEPTANCE=False (acceptance block off until a migration treatment exists)
+results_tables/make_tables.py	shared	results	current	vbs_results_tables/make_tables.py	2026-12-04 00:12	358df16b3ec33485	results_raw.txt -> CMS-style LaTeX tables + PNG
 results_tables/make_equations.py	shared	results	current	vbs_results_tables/make_equations.py	2026-12-04 00:12	c1c96dd3e0add320	equation images for sigma, sigma_fid, uncertainty propagation
 results_tables/results_raw.txt	shared	results	current	vbs_results_tables/results_raw.txt	2026-12-03 10:25	d54ea8b7c9083839	pasted rabbit Hessian results (mu, inclusive, fiducial) the tables are built from
 pocketcoffea_side/config_fiducial_v4_genonly.py	pocketcoffea	fiducial	current	config_fiducial_v4_genonly.py	2026-11-30 11:19	8ed0fe7cbcfd2f7c	gen-only config (no reco skim) feeding make_fiducial_gen_yields.py; DATASET_JSON must point at unskimmed signal NanoAOD

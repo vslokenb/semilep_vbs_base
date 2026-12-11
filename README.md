@@ -18,7 +18,7 @@ tables and equation images from the pasted fit results).
 |---|---|---|
 | `combine/` | Combine side. **Mirrors the `VBSfit/` layout**: drivers (`run_*.sh`, `run2_*.sh`, `profile_fits.sh`) at the top, python in `combine/python/`. Copy both into `.../sensitivities/VBSfit/` to deploy. | lxplus, apptainer image (`pyrun`) + CMSSW/Combine |
 | `rabbit/` | rabbit side: fit/plot loops, hybrid blinding gate, Hessian health check, Hessian and scan-based breakdowns, tensor-vs-card comparison, `README_rabbit.md` (the operating notes). | lxplus, rabbit env (`/eos/user/v/vslokenb/vbs_semilep/rabbit/`) |
-| `results_tables/` | `make_tables.py`, `make_equations.py`, `results_raw.txt` → CMS-style tables / equation images. `INCLUDE_ACCEPTANCE = False` (acceptance block switched off until a migration treatment exists). | Mac, pdflatex + PIL |
+| `results_tables/` | `make_tables.py`, `make_equations.py`, `results_raw.txt` → CMS-style tables / equation images. | Mac, pdflatex + PIL |
 | `pocketcoffea_side/` | `config_fiducial_v4_genonly.py`, the gen-only config that feeds `make_fiducial_gen_yields.py`. | PocketCoffea env |
 | `docs/` | Snapshots of the three `semilep_vbs_base` READMEs (Desktop copies, not the GitHub versions). | — |
 | `legacy/` | `v28_inputs.py`, obsolete (no collected script imports it). | — |
@@ -58,7 +58,7 @@ tables and equation images from the pasted fit results).
    on lxplus before deploying from here.
 2. **The rabbit xsec copies lag the Combine ones.** `rabbit/rabbit_make_xsec_tables.py` was copied from
    `combine/python/make_xsec_tables.py` on 2026-12-03 09:03; the Combine version was edited again at 23:40 and
-   gained `--acceptance-unc` / `--gen-yields` (relative acceptance uncertainty of the predicted σ_fid).
+   has newer options that the rabbit copy lacks.
    `rabbit/rabbit_xsec_breakdown.sh` also differs from the newer `combine/run_xsec_breakdown.sh`.
    The rabbit versions have not been brought up to date.
 3. **Referenced but not on the Mac** (`MISSING_DEPENDENCIES.tsv`): `plot_stacked.py`, `run_impacts_one_cr.sh`,
@@ -70,8 +70,6 @@ tables and equation images from the pasted fit results).
    This repo is not a clone of that one; merging the two is a separate step.
 5. `combine/python/make_datacards.py` and `make_histograms.py` contain the theory-decorrelation-by-sample code
    (`--split-theory-by-sample`, `sample_split`). It is deliberately undocumented here, as in the READMEs.
-6. The fiducial fit has a single POI and no in/out-of-fiducial migration treatment; the acceptance uncertainty of the
-   prediction is therefore not propagated in `results_tables/` (switch: `INCLUDE_ACCEPTANCE` in `make_tables.py`).
 
 ## Not collected on purpose
 
