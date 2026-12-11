@@ -1,0 +1,67 @@
+path	tool	stage	status	source_on_Desktop	source_mtime	sha256_16	note
+combine/run_all.sh	combine	driver	current	run_all.sh	2026-11-10 13:57	ddad5b51f1c31cac	full per-year pipeline; superset of run_all_each_year.sh (--binning --tag --targets --breakdown-jobs --fd-shards); called by the binning scans
+combine/run_binning_scan.sh	combine	driver	current	run_binning_scan.sh	2026-11-10 13:57	0bca599f07b95f71	per-year BDT binning scan (flat-signal N bins), runs run_all.sh per variant
+combine/run_run2_fits.sh	combine	driver	current	run_run2_fits.sh	2026-11-10 13:57	15a6db165d2fe889	full Run-2 combination fits (Asimov + hybrid steps 6-8)
+combine/run_run2_binning_scan.sh	combine	driver	current	run_run2_binning_scan.sh	2026-11-10 13:57	8d661a9a7ca74d20	Run-2 binning variants, one edge set per SR flat in Run-2 summed signal
+combine/run_run2_stats.sh	combine	driver	current	run_run2_stats.sh	2026-11-12 08:44	7643782efafede2e	Run-2 impacts + parallel uncertainty breakdowns
+combine/run_fd_shapes_sharded.sh	combine	driver	current	run_fd_shapes_sharded.sh	2026-10-31 15:09	9c51232f0eb3a7ad	toy-sharded FitDiagnostics postfit bands (pairs with python/merge_fd_shapes.py)
+combine/profile_fits.sh	combine	driver	current	profile_fits.sh	2026-10-29 22:10	016f184e69574af4	timing of each fit-pipeline cost component, read-only on existing cards
+combine/run2_expected_sig.sh	combine	driver	current	run2_expected_sig.sh	2026-11-16 16:12	9937203311e8d963	expected significance on existing Run-2 cards
+combine/run2_prepost_plots.sh	combine	driver	current	run2_prepost_plots.sh	2026-11-18 12:46	46596d966357caae	pre/postfit BDT plots for a year-merged Run-2 card dir
+combine/run2_sigma_r0_r1.sh	combine	driver	current	run2_sigma_r0_r1.sh	2026-11-18 13:01	d7f9208a07b98398	check: signal-theory unc. widen sigma(r) at r=1 but not the r=0 significance
+combine/run_fiducial_fit.sh	combine	fiducial	current	run_fiducial_fit.sh	2026-12-01 18:54	78a48e5c5cf251c8	fiducial-card build + r_fid fit (total / stat / signal-theory-frozen)
+combine/run_xsec_breakdown.sh	combine	xsec	current	run_xsec_breakdown.sh	2026-12-03 23:40	45504075f0366bfc	breakdown tables for mu, inclusive sigma, fiducial sigma (Combine); latest edit 2026-12-03
+combine/python/make_histograms.py	combine	inputs	current	make_histograms.py	2026-10-29 12:51	3e9e7c3dea06c9e9	coffea -> ROOT histograms for 12 channels (4 SR x SR/TTCR/WCR)
+combine/python/make_histograms_kinematics.py	combine	inputs	current	make_histograms_kinematics.py	2026-10-12 10:11	053146f80851b343	kinematic histograms for the systematic-ratio plots
+combine/python/make_inputs_from_manifest.py	combine	inputs	current	make_inputs_from_manifest.py	2026-10-13 11:04	e8e02ce7254346c9	inputs YAML from the v28 manifest
+combine/python/check_inputs_config.py	combine	inputs	current	check_inputs_config.py	2026-11-10 13:57	22809df5dbd2a402	preflight of inputs_<year>.yaml before histogramming
+combine/python/make_binning_scan.py	combine	inputs	current	make_binning_scan.py	2026-11-10 10:57	9f530f4a45a68788	flat-signal binning YAMLs for the scans
+combine/python/make_datacards.py	combine	cards	current	make_datacards.py	2026-11-04 14:46	1be0f1de007cf0de	datacards with rateParams norm_top/norm_wjet, LUMI_SCHEME; theory-decorrelation-by-sample code present but intentionally undocumented
+combine/python/validate_datacards.py	combine	cards	current	validate_datacards.py	2026-10-23 10:38	576ff62c4610b9d2	card vs histogram-file consistency, template by template
+combine/python/make_run2_merged_cards.py	combine	cards	current	make_run2_merged_cards.py	2026-11-12 09:16	4f071332cfdaf7e9	Run-2 card with years merged bin-by-bin per channel
+combine/python/validate_merged_cards.py	combine	cards	current	validate_merged_cards.py	2026-11-18 15:25	778f02cc57d82fed	merged card vs unmerged combineCards card
+combine/python/check_run2_correlations.py	combine	cards	current	check_run2_correlations.py	2026-10-28 16:28	27f1732e39153da5	cross-year correlation scheme check of a Run-2 card
+combine/python/make_hybrid_data.py	combine	hybrid	current	make_hybrid_data.py	2026-11-19 12:49	abc11e2e89e9ab00	hybrid dataset: CR real data + SR MC pseudo-data at CR-fit norms
+combine/python/check_hybrid_norms.py	combine	hybrid	current	check_hybrid_norms.py	2026-10-28 10:42	16327ca86d20c2ca	audit that existing hybrids were built at the CR-fit norms
+combine/python/read_cr_norms.py	combine	hybrid	current	read_cr_norms.py	2026-10-19 10:04	876cbc2197b69592	CR-fit normalisations from FitDiagnostics, one-line output
+combine/python/uncertainty_breakdown.py	combine	xsec	current	uncertainty_breakdown.py	2026-12-03 21:39	7f9f55bf6b0b44ab	scan-based uncertainty breakdown (frozen groups); --signal-nuisances, .json output; latest edit 2026-12-03
+combine/python/make_xsec_tables.py	combine	xsec	current	make_xsec_tables.py	2026-12-03 23:40	47899d2b5540c46d	mu / inclusive / fiducial tables; has --acceptance-unc / --gen-yields (2026-12-03 23:40) -- the rabbit copy lacks these
+combine/python/make_fiducial_cards.py	combine	fiducial	current	make_fiducial_cards.py	2026-11-30 10:19	2698a1f25ccfcb74	fiducial card: signal-theory nuisances rescaled (shape|gen|drop)
+combine/python/make_fiducial_gen_yields.py	combine	fiducial	current	make_fiducial_gen_yields.py	2026-11-30 11:19	0345bc576c5a6a03	gen-level fiducial yields per variation -> YAML
+combine/python/merge_fd_shapes.py	combine	fit	current	merge_fd_shapes.py	2026-10-31 15:09	30e68bbf4f0d0842	merge seeded FitDiagnostics shards (toy-weighted quadrature)
+combine/python/extract_postfit_params.py	combine	fit	current	extract_postfit_params.py	2026-10-16 08:55	ada45c78ed15fbb4	postfit pulls / rateParams / covariance -> JSON
+combine/python/impacts_eta.py	combine	fit	current	impacts_eta.py	2026-11-04 10:12	264398a6e7570c25	progress/ETA of a running combineTool impacts scan
+combine/python/scan_combine_nuisances.py	combine	fit	current	scan_combine_nuisances.py	2026-11-10 22:10	5cb539736e51e392	which nuisances does a Combine fit move (counterpart of rabbit/scan_fit_nuisances.py)
+combine/python/scan_btag_ttbar.py	combine	checks	current	scan_btag_ttbar.py	2026-11-13 10:20	4e0dc08bb9153fe2	every b-tag uncertainty on the TTbar templates
+combine/python/plot_postfit.py	combine	plots	current	plot_postfit.py	2026-09-29 09:00	9c7338bde71be213	CMS-style postfit stacks from FitDiagnostics
+combine/python/plot_stacked_lumi.py	combine	plots	current	plot_stacked_lumi.py	2026-11-12 09:16	594f53738f9d6c3a	plot_stacked.py with a Run-2 luminosity label (plot_stacked.py itself is NOT on the Mac)
+combine/python/make_run2_plot_histfile.py	combine	plots	current	make_run2_plot_histfile.py	2026-11-12 09:16	1e8098596a5b4530	Run-2 plot-only histogram file built from a card
+combine/python/plot_pulls_summary.py	combine	plots	current	plot_pulls_summary.py	2026-11-13 11:17	b97d0f216f7c5f6f	summary pull plots from impacts JSONs
+combine/python/plot_cr_closure.py	combine	plots	current	plot_cr_closure.py	2026-10-16 08:53	5040c9b03bf66667	CR shape closure with postfit nuisances
+combine/python/plot_qvg_postfit.py	combine	plots	current	plot_qvg_postfit.py	2026-10-16 08:54	03251d79e4562fc0	postfit QvG score distributions
+combine/python/plot_sample_syst.py	shared	plots	current	plot_sample_syst.py	2026-11-04 12:52	2c79876cd107f71a	per-sample prefit systematic variations
+combine/python/plot_syst_ratios.py	shared	plots	current	plot_syst_ratios.py	2026-11-02 17:43	7707840c522b7de5	prefit stacks with systematic ratio panels
+combine/python/quick_syst_prepost.py	combine	plots	current	quick_syst_prepost.py	2026-11-02 16:31	aa02cd2d6b386e0e	pre- vs postfit effect of chosen nuisances
+rabbit/README_rabbit.md	rabbit	docs	current	rabbit_docs/README_rabbit.md	2026-12-03 09:07	60f7f47996eedbbf	how to run the VBS cards through rabbit (environment, tensor conversion, fits, Hessian, patches, validation)
+rabbit/check_card_rates.py	rabbit	checks	current	rabbit_docs/check_card_rates.py	2026-11-12 12:58	7d6474901521bf9f	bins/processes whose rate differs from the template integral (rabbit refuses these)
+rabbit/check_hybrid_blinding.py	rabbit	checks	current	rabbit_docs/check_hybrid_blinding.py	2026-11-12 12:17	bfee94d56f5b00bc	gate: hybrid card + tensor provably blind in every SR
+rabbit/check_rabbit_hessian.py	rabbit	checks	current	check_rabbit_hessian.py	2026-11-11 09:47	c230923e238895fb	health check of the Hessian uncertainties of a rabbit result
+rabbit/compare_card_tensor.py	rabbit	checks	current	compare_card_tensor.py	2026-11-10 21:47	9cfbbbf5d17acc7b	tensor vs Combine card, bin by bin
+rabbit/scan_fit_nuisances.py	rabbit	fit	current	scan_fit_nuisances.py	2026-11-10 22:03	799bad368ef21796	which nuisances does a rabbit fit move (pull, constraint, impact)
+rabbit/fit_loop.sh	rabbit	driver	current	rabbit_docs/fit_loop.sh	2026-11-16 06:22	df3292d1a1e184b6	Asimov fits of nominal card sets
+rabbit/fit_loop_hybrid.sh	rabbit	driver	current	rabbit_docs/fit_loop_hybrid.sh	2026-11-16 06:22	dbc7a2d9fc0dd75c	data fits of hybrid sets, gated by the blinding check
+rabbit/plot_loop.sh	rabbit	plots	current	rabbit_docs/plot_loop.sh	2026-11-16 06:22	7c299a8f687e6a89	plots + tables for fit_loop.sh fits (MODE hesse|full)
+rabbit/plot_loop_hybrid.sh	rabbit	plots	current	rabbit_docs/plot_loop_hybrid.sh	2026-11-16 06:22	babf561704312631	plots + tables for the hybrid fits
+rabbit/quicklook_hybrid.sh	rabbit	driver	current	rabbit_docs/quicklook_hybrid.sh	2026-11-16 12:42	18ea158c77fc1f68	one hybrid card end to end -> one log
+rabbit/rabbit_uncertainty_breakdown.py	rabbit	xsec	current	rabbit_docs/rabbit_uncertainty_breakdown.py	2026-12-03 09:05	02e37456f756a746	fast Hessian breakdown, same rows/JSON as the Combine one
+rabbit/rabbit_breakdown_full.py	rabbit	xsec	current	rabbit_docs/rabbit_breakdown_full.py	2026-12-03 09:03	bca1ba73279ba604	likelihood-scan breakdown with rabbit
+rabbit/rabbit_make_xsec_tables.py	rabbit	xsec	current	rabbit_docs/rabbit_make_xsec_tables.py	2026-12-03 09:03	8a4d82a4a2dba587	copy of combine make_xsec_tables.py of 2026-12-03 09:03; LAGS combine/python/make_xsec_tables.py (no --acceptance-unc)
+rabbit/rabbit_xsec_breakdown.sh	rabbit	xsec	current	rabbit_docs/rabbit_xsec_breakdown.sh	2026-12-03 09:04	3f8ae309585874fe	rabbit counterpart of run_xsec_breakdown.sh; differs from the 2026-12-03 23:40 combine version
+results_tables/make_tables.py	shared	results	current	vbs_results_tables/make_tables.py	2026-12-04 00:12	358df16b3ec33485	results_raw.txt -> CMS-style LaTeX tables + PNG; INCLUDE_ACCEPTANCE=False (acceptance block off until a migration treatment exists)
+results_tables/make_equations.py	shared	results	current	vbs_results_tables/make_equations.py	2026-12-04 00:12	c1c96dd3e0add320	equation images for sigma, sigma_fid, uncertainty propagation
+results_tables/results_raw.txt	shared	results	current	vbs_results_tables/results_raw.txt	2026-12-03 10:25	d54ea8b7c9083839	pasted rabbit Hessian results (mu, inclusive, fiducial) the tables are built from
+pocketcoffea_side/config_fiducial_v4_genonly.py	pocketcoffea	fiducial	current	config_fiducial_v4_genonly.py	2026-11-30 11:19	8ed0fe7cbcfd2f7c	gen-only config (no reco skim) feeding make_fiducial_gen_yields.py; DATASET_JSON must point at unskimmed signal NanoAOD
+legacy/v28_inputs.py	combine	inputs	obsolete	v28_inputs.py	2026-10-12 08:47	034888c79d04b5a6	v28 multi-sample reader; no current script imports it (checked by grep)
+docs/VBSfit_README_snapshot.md	docs	docs	snapshot	semilep_vbs_base_READMEs/VBSfit/README.md	2026-11-12 09:16	60889b43dee9eb6a	snapshot of the VBSfit README (Desktop copy of 2026-11-12); the committed GitHub version is older
+docs/Pocket_temporary_workspace_README_snapshot.md	docs	docs	snapshot	semilep_vbs_base_READMEs/Pocket/temporary_workspace/README.md	2026-10-29 12:36	40f5fb3affa946f5	PocketCoffea processing README (2026-10-29)
+docs/root_README_snapshot.md	docs	docs	snapshot	semilep_vbs_base_READMEs/README.md	2026-11-03 10:38	582f551a38150190	repo root README (2026-11-03)

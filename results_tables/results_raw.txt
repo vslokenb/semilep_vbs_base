@@ -1,0 +1,161 @@
+========================================================================================
+1. SIGNAL STRENGTH  mu = sigma / sigma_pred  (standard fit)
+  card   : /eos/user/v/vslokenb/vbs_semilep/sensitivities/VBSfit/cards_run2_crdata_srasimov_flat_r20_b12_merged/combined/datacard.txt
+  dataset: the one stored in the card
+  result: 0.9808  -0.2249/+0.2249
+
+----------------------------------------------------------------------------------------
+Source                                                       down         up  % of value
+----------------------------------------------------------------------------------------
+Total                                                     -0.2249    +0.2249        22.9
+  Data statistical                                        -0.0961    +0.0961         9.8
+    SR data statistics (norm_* fixed)                     -0.0948    +0.0948         9.7
+    Normalisation parameters norm_* (CR data stat.)       -0.0155    +0.0155         1.6
+  MC statistical                                          -0.0634    +0.0634         6.5
+  Systematic (total)                                      -0.2034    +0.2034        20.7
+----------------------------------------------------------------------------------------
+  Background normalisation norm_*, frozen in full fit     -0.0514    +0.0514         5.2   [overlaps the rows below; in no sum]
+----------------------------------------------------------------------------------------
+  AK4 jet energy scale and corrections                    -0.0430    +0.0430         4.4
+  AK8 jet energy scale and corrections                    -0.0073    +0.0073         0.7
+  QvG                                                     -0.0356    +0.0356         3.6
+  FatJet                                                  -0.0327    +0.0327         3.3
+  Parton shower (backgrounds)                             -0.0519    +0.0519         5.3
+  Btagging                                                -0.0414    +0.0414         4.2
+  Scale weights (backgrounds)                             -0.0345    +0.0345         3.5
+  Integrated luminosity                                   -0.0075    +0.0075         0.8
+  Lepton ID                                               -0.0450    +0.0450         4.6
+  Other experimental uncertainties                        -0.0483    +0.0483         4.9
+  Top pT reweighting                                      -0.0023    +0.0023         0.2
+----------------------------------------------------------------------------------------
+  Signal theory (total)                                   -0.1387    +0.1387        14.1
+    shape (BDT shape, channel migration)                  -0.0767    +0.0767         7.8   [from the fiducial card]
+    normalisation (acceptance x efficiency)               -0.1156    +0.1156        11.8   [sqrt(total^2 - shape^2)]
+----------------------------------------------------------------------------------------
+  [check] quadrature sum of the systematic rows           -0.1830    +0.1830        18.7
+----------------------------------------------------------------------------------------
+Signal theory = 6 nuisance(s): LHEPdfWeight_alpha_S, LHEPdfWeight_pdf, LHEScaleWeight_fact_scale_signal, LHEScaleWeight_renorm_scale_signal, sf_partonshower_fsr_signal
+, sf_partonshower_isr_signal
+  NOTE: 2 of them also act on a background in the card, so
+  the signal theory rows include that background effect: LHEPdfWeight_alpha_S, LHEPdfWeight_pdf
+norm_*: unconstrained normalisation parameters fixed by the CR data. Two rows:
+  "CR data stat." is the CR statistical precision alone (method: Hessian covariance).
+  "frozen in full fit" is how much the total shrinks if the normalisations were
+  known exactly with all systematics floating -- the quantity the impact plot
+  shows. It is shared with every systematic that changes the CR yield, so it
+  overlaps the systematic rows and is not added to them.
+Rows are conditional variances from the Hessian covariance (C_rG C_GG^-1 C_Gr):
+  symmetric, Gaussian approximation; they need not add up exactly to the total.
+Method: rabbit Hessian (conditional covariance)
+
+========================================================================================
+2. INCLUSIVE CROSS SECTION  [fb]
+  N_reco = L x sigma x eps   (standard fit; sigma = mu x sigma_pred)
+  L          = 138 fb^-1
+  sigma_pred = 2376.3 fb   (inclusive, what the signal MC is normalised to)
+  N_reco(MC) = 1317.9 signal events in the signal regions (boosted_e, boosted_mu, resolved_e, resolved_mu)
+               [1317.9 including the control regions]
+  eps        = N_reco(MC) / (L x sigma_pred) = 4.019e-03   (acceptance x reconstruction efficiency)
+  N_reco(fit)= mu x N_reco(MC) = 1292.6   ->   sigma = N_reco(fit) / (L x eps) = 2330.69 fb
+  result: 2330.69  -534.54/+534.54 fb
+
+----------------------------------------------------------------------------------------
+Source                                                       down         up  % of value
+----------------------------------------------------------------------------------------
+Total                                                     -534.54    +534.54        22.9
+  Data statistical                                        -228.29    +228.29         9.8
+    SR data statistics (norm_* fixed)                     -225.29    +225.29         9.7
+    Normalisation parameters norm_* (CR data stat.)        -36.89     +36.89         1.6
+  MC statistical                                          -150.77    +150.77         6.5
+  Systematic (total)                                      -483.34    +483.34        20.7
+----------------------------------------------------------------------------------------
+  Background normalisation norm_*, frozen in full fit     -122.06    +122.06         5.2   [overlaps the rows below; in no sum]
+----------------------------------------------------------------------------------------
+  AK4 jet energy scale and corrections                    -102.29    +102.29         4.4
+  AK8 jet energy scale and corrections                     -17.39     +17.39         0.7
+  QvG                                                      -84.62     +84.62         3.6
+  FatJet                                                   -77.60     +77.60         3.3
+  Parton shower (backgrounds)                             -123.33    +123.33         5.3
+  Btagging                                                 -98.44     +98.44         4.2
+  Scale weights (backgrounds)                              -81.88     +81.88         3.5
+  Integrated luminosity                                    -17.79     +17.79         0.8
+  Lepton ID                                               -106.82    +106.82         4.6
+  Other experimental uncertainties                        -114.89    +114.89         4.9
+  Top pT reweighting                                        -5.56      +5.56         0.2
+----------------------------------------------------------------------------------------
+  Signal theory (total)                                   -329.63    +329.63        14.1
+    shape (BDT shape, channel migration)                  -182.27    +182.27         7.8   [from the fiducial card]
+    normalisation (acceptance x efficiency)               -274.65    +274.65        11.8   [sqrt(total^2 - shape^2)]
+----------------------------------------------------------------------------------------
+  [check] quadrature sum of the systematic rows           -434.93    +434.93        18.7
+----------------------------------------------------------------------------------------
+Signal theory = 6 nuisance(s): LHEPdfWeight_alpha_S, LHEPdfWeight_pdf, LHEScaleWeight_fact_scale_signal, LHEScaleWeight_renorm_scale_signal, sf_partonshower_fsr_signal
+, sf_partonshower_isr_signal
+  NOTE: 2 of them also act on a background in the card, so
+  the signal theory rows include that background effect: LHEPdfWeight_alpha_S, LHEPdfWeight_pdf
+norm_*: unconstrained normalisation parameters fixed by the CR data. Two rows:
+  "CR data stat." is the CR statistical precision alone (method: Hessian covariance).
+  "frozen in full fit" is how much the total shrinks if the normalisations were
+  known exactly with all systematics floating -- the quantity the impact plot
+  shows. It is shared with every systematic that changes the CR yield, so it
+  overlaps the systematic rows and is not added to them.
+Rows are conditional variances from the Hessian covariance (C_rG C_GG^-1 C_Gr):
+  symmetric, Gaussian approximation; they need not add up exactly to the total.
+Method: rabbit Hessian (conditional covariance)
+Every row is the signal strength row x sigma_pred. The signal theory
+  normalisation row is the theory uncertainty on eps; it also contains the
+  uncertainty on sigma_pred itself if the scale/PDF templates are not
+  normalised to the varied total cross section.
+
+========================================================================================
+3. FIDUCIAL CROSS SECTION  [fb]
+  card           : /eos/user/v/vslokenb/vbs_semilep/sensitivities/VBSfit/cards_run2_crdata_srasimov_flat_r20_b12_merged_fid_shape/combined/datacard.txt
+  sigma_fid(pred): 45.7 fb
+  r_fid          : 0.9812
+  result: 44.841  -8.823/+8.823 fb
+
+----------------------------------------------------------------------------------------
+Source                                                       down         up  % of value
+----------------------------------------------------------------------------------------
+Total                                                      -8.823     +8.823        19.7
+  Data statistical                                         -4.392     +4.392         9.8
+    SR data statistics (norm_* fixed)                      -4.334     +4.334         9.7
+    Normalisation parameters norm_* (CR data stat.)        -0.710     +0.710         1.6
+  MC statistical                                           -2.901     +2.901         6.5
+  Systematic (total)                                       -7.652     +7.652        17.1
+----------------------------------------------------------------------------------------
+  Background normalisation norm_*, frozen in full fit      -2.280     +2.280         5.1   [overlaps the rows below; in no sum]
+----------------------------------------------------------------------------------------
+  AK4 jet energy scale and corrections                     -1.918     +1.918         4.3
+  AK8 jet energy scale and corrections                     -0.329     +0.329         0.7
+  QvG                                                      -1.556     +1.556         3.5
+  FatJet                                                   -1.488     +1.488         3.3
+  Parton shower (backgrounds)                              -2.327     +2.327         5.2
+  Btagging                                                 -1.893     +1.893         4.2
+  Scale weights (backgrounds)                              -1.524     +1.524         3.4
+  Integrated luminosity                                    -0.342     +0.342         0.8
+  Lepton ID                                                -1.955     +1.955         4.4
+  Other experimental uncertainties                         -2.189     +2.189         4.9
+  Top pT reweighting                                       -0.098     +0.098         0.2
+----------------------------------------------------------------------------------------
+  Signal theory: shape (in the measurement)                -3.507     +3.507         7.8
+  Signal theory: normalisation -- NOT INCLUDED             -5.284     +5.284        11.8   [removed from the fit; shown for reference]
+----------------------------------------------------------------------------------------
+  [check] quadrature sum of the systematic rows            -6.386     +6.386        14.2
+----------------------------------------------------------------------------------------
+Signal theory = 6 nuisance(s): LHEPdfWeight_alpha_S, LHEPdfWeight_pdf, LHEScaleWeight_fact_scale_signal, LHEScaleWeight_renorm_scale_signal, sf_partonshower_fsr_signal
+, sf_partonshower_isr_signal
+  NOTE: 2 of them also act on a background in the card, so
+  the signal theory rows include that background effect: LHEPdfWeight_alpha_S, LHEPdfWeight_pdf
+norm_*: unconstrained normalisation parameters fixed by the CR data. Two rows:
+  "CR data stat." is the CR statistical precision alone (method: Hessian covariance).
+  "frozen in full fit" is how much the total shrinks if the normalisations were
+  known exactly with all systematics floating -- the quantity the impact plot
+  shows. It is shared with every systematic that changes the CR yield, so it
+  overlaps the systematic rows and is not added to them.
+Rows are conditional variances from the Hessian covariance (C_rG C_GG^-1 C_Gr):
+  symmetric, Gaussian approximation; they need not add up exactly to the total.
+Method: rabbit Hessian (conditional covariance)
+Fiducial card: the signal theory nuisances are rescaled so the total signal
+  yield stays fixed; their normalisation effect (acceptance x efficiency)
+  belongs to the predicted sigma_fid and is NOT in the total above.
