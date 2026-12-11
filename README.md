@@ -10,6 +10,8 @@ The analysis chain is: PocketCoffea (coffea histograms, **not** in this repo exc
 `rabbit/` (TensorFlow Hessian fits; independent of the Combine workflow) → `results_tables/` (LaTeX
 tables and equation images from the pasted fit results).
 
+**How to run the latest fits, with the settings for systematics and preferences: see [`RUNBOOK.md`](RUNBOOK.md).**
+
 ## Layout
 
 | Directory | What it holds | Where it runs |
