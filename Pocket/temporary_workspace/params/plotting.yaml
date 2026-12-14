@@ -82,10 +82,9 @@ plotting_style:
     - WminusTo2JZTo2LJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
     - WminusToLNuWminusTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
     - WminusToLNuZTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
-    - WplusTo2JWminusToLNuJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV
+    - WplusTo2JWminusToLNuJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
     - WplusToLNuZTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
     - ZTo2LZTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
-    - WplusToLNuWminusTo2JJJ_dipoleRecoil_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8
     Ttbar:
     - TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8
     - TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8
@@ -189,11 +188,11 @@ plotting_style:
     ttZJets_TuneCP5_13TeV_madgraphMLM_pythia8: false
     ttWJets_TuneCP5_13TeV_madgraphMLM_pythia8: false
     WplusTo2JZTo2LJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
-    WplusToLNuWminusTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV: false
+    WplusToLNuWminusTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
     WplusToLNuWplusTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
     WminusTo2JZTo2LJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
     WminusToLNuWminusTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
-    WplusTo2JWminusToLNuJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV: false
+    WplusTo2JWminusToLNuJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
     ZTo2LZTo2JJJ_QCD_LO_SM_MJJ100PTJ10_TuneCP5_13TeV-madgraph-pythia8: false
     WWW_4F_TuneCP5_13TeV-amcatnlo-pythia8: false
     WZZ_TuneCP5_13TeV-amcatnlo-pythia8: false
