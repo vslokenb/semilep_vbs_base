@@ -86,6 +86,13 @@ cloudpickle.register_pickle_by_value(reweighting_st)
 cloudpickle.register_pickle_by_value(custom_cut_functions)
 localdir = os.path.dirname(os.path.abspath(__file__))
 
+# b-tagging: fixed-WP weight (BTV method 1a, deepJet L/H, per-era MC efficiency
+# maps from config_btag_eff_run2.py) in place of the deepJet shape SF sf_btag
+import cloudpickle, btag_fixedwp_run2
+from btag_fixedwp_run2 import BTagFixedWPWeightRun2
+cloudpickle.register_pickle_by_value(btag_fixedwp_run2)
+
+
 
 default_parameters = defaults.get_default_parameters()
 defaults.register_configuration_dir("config_dir", localdir)
@@ -1060,10 +1067,10 @@ cfg = Configurator(
         
     },
     calibrators=default_calibrators_sequence+[MuonsRochesterCalibrator],
-    weights_classes=common_weights + [MuonGoodLeadWeight, ElectronGoodLeadWeight] + [PileupWeight] + [SF_L1prefiring] + [wjet_reweight]+[SF_ele_trigger]+[DPHI_SF]+[MuonGoodLeadWeightBoosted]+[ElectronGoodLeadWeightBoosted]+ [LHEScaleWeightWrapper, LHEPdfWeightWrapper]+[FatJetTau21Weight,FatJetWvsQCDWeight,QGTaggingWeight]+[TopPtReweight],
+    weights_classes=[BTagFixedWPWeightRun2] + common_weights + [MuonGoodLeadWeight, ElectronGoodLeadWeight] + [PileupWeight] + [SF_L1prefiring] + [wjet_reweight]+[SF_ele_trigger]+[DPHI_SF]+[MuonGoodLeadWeightBoosted]+[ElectronGoodLeadWeightBoosted]+ [LHEScaleWeightWrapper, LHEPdfWeightWrapper]+[FatJetTau21Weight,FatJetWvsQCDWeight,QGTaggingWeight]+[TopPtReweight],
     weights={
         "common": {
-            "inclusive": ["genWeight", "lumi", "XS", "PileupWeight", "sf_mu_id","sf_mu_iso","sf_ele_id","sf_ele_reco","sf_mu_trigger","sf_ele_trigger_run2","sf_L1prefiring","sf_jet_puId","sf_partonshower_isr", "sf_partonshower_fsr", "sf_btag","sf_fj_WvsQCD","sf_fj_tau21","sf_qgtagging", "LHEScaleWeight", "LHEPdfWeight"],
+            "inclusive": ["genWeight", "lumi", "XS", "PileupWeight", "sf_mu_id","sf_mu_iso","sf_ele_id","sf_ele_reco","sf_mu_trigger","sf_ele_trigger_run2","sf_L1prefiring","sf_jet_puId","sf_partonshower_isr", "sf_partonshower_fsr", "sf_btag_fixedwp","sf_fj_WvsQCD","sf_fj_tau21","sf_qgtagging", "LHEScaleWeight", "LHEPdfWeight"],
             "bycategory": {
                 "resolved_mu":           ["muon_inverttight_to_fake"],
                 "resolved_e":            ["electron_inverttight_to_fake"],
