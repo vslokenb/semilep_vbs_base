@@ -1,0 +1,25 @@
+{
+    "TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix": {
+        "metadata": {
+            "das_names": "['/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v4/NANOAODSIM']",
+            "sample": "TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8",
+            "year": "2023_preBPix",
+            "isMC": "True",
+            "xsec": "4.7111",
+            "nevents": "2143388",
+            "size": "4447255450",
+            "isSkim": "True",
+            "skim_efficiency": "0.4346761306023119",
+            "skim_rescale_genweights": "2.3006039"
+        },
+        "files": [
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_1.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_2.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_3.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_4.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_5.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_6.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix/TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix_7.root"
+        ]
+    }
+}

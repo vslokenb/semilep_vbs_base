@@ -1,0 +1,8 @@
+# c01: 150 workers, 679 worker-hours, predicted wall 5.03 h
+group-samples:
+  # 2270 chunks, 556 worker-hours, about 238 min
+  c01_g01:
+    - WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 501 chunks, 123 worker-hours, about 64 min
+  c01_g02:
+    - WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8

@@ -1,0 +1,89 @@
+# params/classifiers_2023_v2.yaml
+#
+# 2023 (both periods): the 2024-trained BDTs without forward-jet QvG (bdt_24lumi_woforwardqvg;
+# central/forward QvG split, DeepMETResolutionTuneCorr inputs), same models as
+# params/classifiers_2024.yaml, for workflow_evaluate_2023_<era>_v2.py. No WW-vs-WZ BDTs (2D BDT
+# histograms switched off in config_semilep_evaluateMC_2023_<era>.py). Paths relative to params/.
+classifiers:
+  "2023_preBPix":
+    boosted_mu:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_0_iter_298.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_1_iter_233.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_2_iter_261.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_3_iter_263.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_4_iter_238.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_5_iter_373.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_6_iter_253.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_7_iter_194.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_8_iter_266.json
+    boosted_e:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_0_iter_236.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_1_iter_255.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_2_iter_343.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_3_iter_247.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_4_iter_199.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_5_iter_273.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_6_iter_316.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_7_iter_229.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_8_iter_305.json
+    resolved_mu:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_0_iter_477.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_1_iter_489.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_2_iter_398.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_3_iter_572.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_4_iter_595.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_5_iter_452.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_6_iter_502.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_7_iter_464.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_8_iter_434.json
+    resolved_e:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_0_iter_479.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_1_iter_447.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_2_iter_327.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_3_iter_420.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_4_iter_475.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_5_iter_420.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_6_iter_463.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_7_iter_560.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_8_iter_338.json
+  "2023_postBPix":
+    boosted_mu:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_0_iter_298.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_1_iter_233.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_2_iter_261.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_3_iter_263.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_4_iter_238.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_5_iter_373.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_6_iter_253.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_7_iter_194.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_mu_8_iter_266.json
+    boosted_e:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_0_iter_236.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_1_iter_255.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_2_iter_343.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_3_iter_247.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_4_iter_199.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_5_iter_273.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_6_iter_316.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_7_iter_229.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_boosted_e_8_iter_305.json
+    resolved_mu:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_0_iter_477.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_1_iter_489.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_2_iter_398.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_3_iter_572.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_4_iter_595.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_5_iter_452.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_6_iter_502.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_7_iter_464.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_mu_8_iter_434.json
+    resolved_e:
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_0_iter_479.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_1_iter_447.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_2_iter_327.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_3_iter_420.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_4_iter_475.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_5_iter_420.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_6_iter_463.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_7_iter_560.json
+      - ${config_dir:}/../bdt_24lumi_woforwardqvg/bdt_resolved_e_8_iter_338.json

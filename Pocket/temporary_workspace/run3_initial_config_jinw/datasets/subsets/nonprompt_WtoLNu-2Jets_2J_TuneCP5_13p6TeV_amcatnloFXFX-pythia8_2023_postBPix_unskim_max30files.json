@@ -1,0 +1,45 @@
+{
+    "WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_postBPix": {
+        "metadata": {
+            "das_names": "['/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v2/NANOAODSIM']",
+            "sample": "WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+            "year": "2023_postBPix",
+            "isMC": "True",
+            "xsec": "3210.3",
+            "nevents": "99486651",
+            "size": "153835474471"
+        },
+        "files": [
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/0b9e7625-d80e-4ebb-806d-81bc7275e876.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/d9a1dd29-d57c-4795-86b2-5860daaaa4c3.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/852618b2-7ff9-417c-858d-c3ec133c4dcf.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/3cc8e857-951d-46a9-a5fe-c420a7f1548a.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/8ced20f8-6685-487e-a7ec-637d7bdcbb66.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/46f7583f-7cb5-4045-ab97-ea26f4a8c6f3.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/711e2a68-f327-4e34-9505-b470939fa132.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/046beb7e-508f-4ba2-a478-742f62f7ccb5.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/af24a6fd-c6ae-4262-81fe-671ff62c528d.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/c4391d78-b31c-4386-9833-6f5c79c398a0.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/893c814c-6140-4af6-92f5-949d642ee1e5.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/4f07d705-9a55-4978-8076-fa9f5f187563.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/91682033-c0c8-4193-98f0-60264f7c1bdd.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/d1665634-2de2-49a7-8649-678c968e1f46.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/f54194d6-1a52-45ca-8f25-b976f8f0a367.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/526fb819-7032-4706-9f10-388ff909330d.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/2560ad79-ffe6-4c4d-815c-d8e53397aee0.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/7b6587f5-c141-48f8-9478-8d4ceccc1591.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/4d9defaa-b681-4f92-9d75-4f4346e17dc6.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/06ee671a-993c-4b73-bff5-576e56d77de4.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/dfead883-f735-4b5f-9a5a-817d9340a9b2.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/2fe6ac67-919d-450a-94b6-b6c9aa014e7f.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/0c59756b-5161-4158-acbe-e3ef8f26550d.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/a6e85a94-c644-4d53-a380-3aa3c10ffabd.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/ecdd65f7-3163-4496-97a8-966d040e25e2.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/14566e7e-e4e3-4912-af57-bcc5bf6c5632.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/1f0c5fdb-b9ad-480e-bdbe-8dc8a2650ff3.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/58dfc4f1-5773-4192-9eb6-29c4fd4268b5.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/a4b1f6fd-2894-4626-97f1-b821c164a9cb.root",
+            "root://cms-xrd-global.cern.ch//store/mc/Run3Summer23BPixNanoAODv12/WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/NANOAODSIM/130X_mcRun3_2023_realistic_postBPix_v2-v2/30000/5b63e89a-e683-4a89-b161-af2d261a1051.root"
+        ]
+    }
+}

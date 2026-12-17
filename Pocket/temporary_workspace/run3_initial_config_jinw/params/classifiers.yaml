@@ -1,0 +1,43 @@
+classifiers:
+  "2022_postEE":
+    boosted_mu:
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_0_iter_122.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_1_iter_204.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_2_iter_102.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_3_iter_128.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_4_iter_196.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_5_iter_186.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_6_iter_154.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_7_iter_149.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_mu_8_iter_134.json
+    boosted_e:
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_0_iter_176.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_1_iter_148.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_2_iter_141.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_3_iter_128.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_4_iter_91.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_5_iter_193.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_6_iter_182.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_7_iter_122.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_boosted_e_8_iter_138.json
+    resolved_mu:
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_0_iter_204.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_1_iter_224.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_2_iter_201.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_3_iter_181.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_4_iter_219.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_5_iter_207.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_6_iter_235.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_7_iter_150.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_mu_8_iter_206.json
+
+    resolved_e:
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_0_iter_135.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_1_iter_145.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_2_iter_114.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_3_iter_131.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_4_iter_207.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_5_iter_149.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_6_iter_107.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_7_iter_198.json
+      - /afs/cern.ch/work/j/jinw/public/semilep_vbs_base/Pocket/run3/bdt_22EElumi_PNetqvg_v1/bdt_resolved_e_8_iter_157.json

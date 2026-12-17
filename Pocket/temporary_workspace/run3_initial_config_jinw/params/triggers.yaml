@@ -1,0 +1,50 @@
+# params/triggers.yaml
+
+HLT_triggers:
+  "2022_preEE":
+    SingleMuon:
+      - IsoMu24
+    Muon:
+      - IsoMu24
+    EGamma: 
+      - Ele32_WPTight_Gsf
+  "2022_postEE":
+    SingleMuon:
+      - IsoMu24
+    Muon:
+      - IsoMu24
+    EGamma:
+      - Ele32_WPTight_Gsf
+  # 2023: IsoMu24 and Ele30_WPTight_Gsf are unprescaled in Run2023C and D
+  # (checked in 22Sep2023 NanoAOD: every Ele32/IsoMu27 event also fires
+  # Ele30/IsoMu24); EGM 2023 trigger SFs exist only for Ele30 (HLT_SF_Ele30_*),
+  # MUO 2023 SFs for IsoMu24.
+  "2023_preBPix":
+    SingleMuon:
+      - IsoMu24
+    Muon:
+      - IsoMu24
+    EGamma:
+      - Ele30_WPTight_Gsf
+  "2023_postBPix":
+    SingleMuon:
+      - IsoMu24
+    Muon:
+      - IsoMu24
+    EGamma:
+      - Ele30_WPTight_Gsf
+  # Ele32_WPTight_Gsf is still unprescaled in 2024, but the EGM 2024 trigger
+  # SFs are only provided for Ele30_WPTight_Gsf.
+  "2024":
+    SingleMuon:
+      - IsoMu24
+    Muon:
+      - IsoMu24
+    EGamma:
+      - Ele30_WPTight_Gsf
+  "2017":
+    SingleEle:
+      - Ele32_WPTight_Gsf
+    SingleMuon: 
+      - IsoMu27
+    

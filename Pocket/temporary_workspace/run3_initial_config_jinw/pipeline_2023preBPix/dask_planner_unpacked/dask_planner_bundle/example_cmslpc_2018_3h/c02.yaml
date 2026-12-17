@@ -1,0 +1,5 @@
+# c02: 331 workers, 843 worker-hours, predicted wall 2.80 h
+group-samples:
+  # 3387 chunks, 843 worker-hours, about 168 min
+  c02_g01:
+    - TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8

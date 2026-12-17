@@ -1,0 +1,19 @@
+{
+    "TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8_2023_preBPix": {
+        "metadata": {
+            "das_names": "['/TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v15-v2/NANOAODSIM']",
+            "sample": "TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8",
+            "year": "2023_preBPix",
+            "isMC": "True",
+            "xsec": "87.2",
+            "nevents": "208142",
+            "size": "377201107",
+            "isSkim": "True",
+            "skim_efficiency": "0.0723217512161223",
+            "skim_rescale_genweights": "14.121299"
+        },
+        "files": [
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8_2023_preBPix/TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8_2023_preBPix_1.root"
+        ]
+    }
+}

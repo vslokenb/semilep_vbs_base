@@ -1,0 +1,22 @@
+{
+    "WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix": {
+        "metadata": {
+            "das_names": "['/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8/Run3Summer23NanoAODv12-130X_mcRun3_2023_realistic_v14-v3/NANOAODSIM']",
+            "sample": "WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+            "year": "2023_preBPix",
+            "isMC": "True",
+            "xsec": "50681.31",
+            "nevents": "1160231",
+            "size": "1194602121",
+            "isSkim": "True",
+            "skim_efficiency": "0.0028958791604927355",
+            "skim_rescale_genweights": "325.1012"
+        },
+        "files": [
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix_1.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix_2.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix_3.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix/WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix_4.root"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_postBPix": {
+        "metadata": {
+            "das_names": "['/ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8/Run3Summer23BPixNanoAODv12-130X_mcRun3_2023_realistic_postBPix_v2-v2/NANOAODSIM']",
+            "sample": "ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8",
+            "year": "2023_postBPix",
+            "isMC": "True",
+            "xsec": "0.01591",
+            "nevents": "255358",
+            "size": "507110909",
+            "isSkim": "True",
+            "skim_efficiency": "0.14281767337807605",
+            "skim_rescale_genweights": "7.009676"
+        },
+        "files": [
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_postBPix/ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_postBPix_1.root"
+        ]
+    }
+}

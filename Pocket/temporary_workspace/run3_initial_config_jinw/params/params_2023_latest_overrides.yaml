@@ -1,0 +1,17 @@
+# Loaded LAST by config_semilep_evaluateMC_2023_preBPix_blinded.py (user, 2026-12-10: "call in the very most
+# recent PocketCoffea updates for lepton SF etc"). Jin's params/params_2023.yaml pins the electron HLT SF to
+# EGM tag 2025-12-15; the newest CVMFS tag is 2026-12-01 (same Electron-HLT-SF / HLT_SF_Ele30_MediumID content
+# layout), matching the EGM reco/ID/scale-smearing tags of the merged upstream PocketCoffea defaults.
+# Everything else already resolves to the newest CVMFS tag (MUO 2026-06-18, LUM 2024-01-31, BTV 2025-08-20,
+# JME 2026-07-15), checked 2026-12-10.
+lepton_scale_factors:
+  electron_sf:
+    trigger_sf:
+      "2023_preBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23CSep23-Summer23-NanoAODv12,EGM,electronHlt.json.gz,2026-12-01}
+        path: HLT_SF_Ele30_MediumID
+      "2023_postBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23DSep23-Summer23BPix-NanoAODv12,EGM,electronHlt.json.gz,2026-12-01}
+        path: HLT_SF_Ele30_MediumID

@@ -1,0 +1,682 @@
+{
+  "schema_version": 2,
+  "corrections": [
+    {
+      "name": "fj_tau21_SF",
+      "version": 2,
+      "inputs": [
+        {
+          "name": "systematic",
+          "type": "string",
+          "description": "Variation key: nominal / stat_up / stat_down / pileup_up / pileup_down / sf_btag_up / sf_btag_down / sf_partonshower_isr_up / sf_partonshower_isr_down / sf_partonshower_fsr_up / sf_partonshower_fsr_down / JES_up / JES_down / JER_up / JER_down"
+        },
+        {
+          "name": "fjtype",
+          "type": "string",
+          "description": "matched or unmatched"
+        },
+        {
+          "name": "tau21",
+          "type": "real",
+          "description": "fatjet tau21; coarse bins [0, 0.45, 1.0]"
+        }
+      ],
+      "output": {
+        "name": "weight",
+        "type": "real",
+        "description": "Per-event tau21 scale factor weight"
+      },
+      "data": {
+        "nodetype": "category",
+        "input": "systematic",
+        "content": [
+          {
+            "key": "nominal",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.960995062068602,
+                      1.0290531145811468
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9098440361408567,
+                      1.26772927391231
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "stat_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9662440078126887,
+                      1.0340350286033344
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9151122740430274,
+                      1.2826393549176245
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "stat_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9557461163245152,
+                      1.0240712005589592
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9045757982386861,
+                      1.2528191929069956
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "pileup_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9620497475537813,
+                      1.0299258139241865
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.910409054087051,
+                      1.26933948927562
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "pileup_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9599403765834227,
+                      1.028180415238107
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9092790181946625,
+                      1.266119058549
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_btag_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9610127041783886,
+                      1.0290656997188645
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.909956272319694,
+                      1.2681015809079135
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_btag_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9609774199588154,
+                      1.029040529443429
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9097317999620195,
+                      1.2673569669167066
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_partonshower_isr_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9625979024363205,
+                      1.0303481773250491
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9124804981809524,
+                      1.2773531680119874
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_partonshower_isr_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9593922217008835,
+                      1.0277580518372444
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.907207574100761,
+                      1.2581053798126327
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_partonshower_fsr_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      1.0181059162281623,
+                      1.0734160491077227
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9387597798322619,
+                      1.369841993996052
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "sf_partonshower_fsr_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9038842079090417,
+                      0.984690180054571
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.8809282924494516,
+                      1.165616553828568
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "JES_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9646837736407474,
+                      1.0320499792965057
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9125372944502121,
+                      1.2779600015500185
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "JES_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9573063504964565,
+                      1.026056249865788
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9071507778315013,
+                      1.2574985462746016
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "JER_up",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9614044556142923,
+                      1.029381642312509
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9103738655792706,
+                      1.2699356232356014
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "key": "JER_down",
+            "value": {
+              "nodetype": "category",
+              "input": "fjtype",
+              "content": [
+                {
+                  "key": "unmatched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9605856685229116,
+                      1.0287245868497845
+                    ],
+                    "flow": "clamp"
+                  }
+                },
+                {
+                  "key": "matched",
+                  "value": {
+                    "nodetype": "binning",
+                    "input": "tau21",
+                    "edges": [
+                      0.0,
+                      0.45,
+                      1.0
+                    ],
+                    "content": [
+                      0.9093142067024429,
+                      1.2655229245890187
+                    ],
+                    "flow": "clamp"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

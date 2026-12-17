@@ -1,0 +1,4 @@
+pileupJSONfiles:
+    "2024":
+        file: /cvmfs/cms-griddata.cern.ch/cat/metadata/LUM/Run3-25Prompt-Summer24-NanoAODv15/latest/puWeights_2025pp_Golden_Summer24_25ns_69200ub.json.gz
+        name: Pileup

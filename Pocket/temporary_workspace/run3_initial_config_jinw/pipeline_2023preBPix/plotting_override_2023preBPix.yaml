@@ -1,0 +1,26 @@
+# This build fills a `variation` axis for data as well as MC (same structure as
+# the Run 2 v29-v31 outputs), but PocketCoffea's default style declares only
+# year+cat for data, so PlotManager raises
+#   ConfigKeyError: Missing key variation (categorical_axes_data.variation)
+# Declaring the axis here matches the style to the histograms actually produced.
+plotting_style:
+  categorical_axes_data:
+    year: years
+    cat: categories
+    variation: variations
+  # 2026-12-14: legend overlapped the CMS label (14 entries at fontsize 18): smaller legend font, and the 2023 tW
+  # samples (split by decay) grouped into TW (params/plotting.yaml only lists the 2024 DR_AtLeastOneLepton names).
+  fontsize_legend: 13
+  samples_groups:
+    TW:
+    - TWminus_DR_AtLeastOneLepton_TuneCP5_13p6TeV_powheg-pythia8
+    - TbarWplus_DR_AtLeastOneLepton_TuneCP5_13p6TeV_powheg-pythia8
+    - TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+    - TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+    - TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+    - TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+  # 2026-12-14, user: same plotter as the Run-2 plots -> print the category ("Cat: <channel>") and year on every plot
+  # (params/plotting.yaml of the Run-2 workspace has print_info category/year true; Jin's 2023 params set both false).
+  print_info:
+    category: true
+    year: true

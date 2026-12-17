@@ -1,0 +1,26 @@
+# params/jets_calibration_2023_ak8.yaml
+# Loaded ONLY by config_datamc_2023.py.
+#
+# jets_calibration.yaml ends with
+#     variations: "${default_jets_calibration.variations.full_variations}"
+# and inside full_variations the AK8 entry aliases the Run 2-only AK4PFchs:
+#     AK8PFPuppi: "${default_jets_calibration.variations.full_variations.AK4PFchs}"
+# so a 2023 dataset raises
+#     ConfigKeyError: Missing key 2023_postBPix
+#     full_key: jets_calibration.variations.AK8PFPuppi.2023_postBPix
+#
+# Overriding that key with an explicit mapping replaces the alias, so the Run 2
+# years are restated here alongside 2023. Run 2 configs do not load this file.
+default_jets_calibration:
+  variations:
+    full_variations:
+      AK8PFPuppi:
+        2016_PreVFP: "${default_jets_calibration.variations.full_variations.AK4PFchs.2016_PreVFP}"
+        2016_PostVFP: "${default_jets_calibration.variations.full_variations.AK4PFchs.2016_PostVFP}"
+        "2017": "${default_jets_calibration.variations.full_variations.AK4PFchs.2017}"
+        "2018": "${default_jets_calibration.variations.full_variations.AK4PFchs.2018}"
+        2022_preEE: "${default_jets_calibration.variations.full_variations.AK4PFPuppi.2022_preEE}"
+        2022_postEE: "${default_jets_calibration.variations.full_variations.AK4PFPuppi.2022_postEE}"
+        2023_preBPix: "${default_jets_calibration.variations.full_variations.AK4PFPuppi.2023_preBPix}"
+        2023_postBPix: "${default_jets_calibration.variations.full_variations.AK4PFPuppi.2023_postBPix}"
+        "2024": "${default_jets_calibration.variations.full_variations.AK4PFPuppi.2024}"

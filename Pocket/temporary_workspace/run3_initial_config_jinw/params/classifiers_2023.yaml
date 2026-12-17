@@ -1,0 +1,98 @@
+# params/classifiers_2023.yaml
+#
+# 2023 BDTs (both periods): signal-vs-background BDTs with the central/forward PNet QvG split
+# (bdt_withforwardqvg_fixssWW, 5 folds, trained with the fixed ssWW samples; inputs built by
+# workflow_evaluate_2023.py as in bdt_kfold_remove_forwardQvG.py split_qg_by_eta);
+# WW-vs-WZ BDTs: the 2022 v5 models (bdt_22EElumi_v5_WWvsWZ_merged), as in classifiers_v8_2024.yaml
+# (no retrained WW-vs-WZ models). Paths relative to this params/ directory.
+classifiers:
+  "2023_preBPix":
+    boosted_WW_WZ:
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_0_iter_39.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_1_iter_79.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_2_iter_58.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_3_iter_47.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_4_iter_77.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_5_iter_59.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_6_iter_61.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_7_iter_56.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_8_iter_65.json
+    resolved_WW_WZ:
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_0_iter_42.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_1_iter_30.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_2_iter_59.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_3_iter_96.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_4_iter_71.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_5_iter_44.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_6_iter_46.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_7_iter_40.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_8_iter_47.json
+    boosted_mu:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_0_iter_187.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_1_iter_157.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_2_iter_168.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_3_iter_151.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_4_iter_120.json
+    boosted_e:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_0_iter_130.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_1_iter_179.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_2_iter_120.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_3_iter_107.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_4_iter_154.json
+    resolved_e:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_0_iter_171.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_1_iter_189.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_2_iter_168.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_3_iter_185.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_4_iter_163.json
+    resolved_mu:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_0_iter_223.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_1_iter_182.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_2_iter_154.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_3_iter_172.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_4_iter_201.json
+  "2023_postBPix":
+    boosted_WW_WZ:
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_0_iter_39.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_1_iter_79.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_2_iter_58.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_3_iter_47.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_4_iter_77.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_5_iter_59.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_6_iter_61.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_7_iter_56.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_boosted_mu_boosted_e_8_iter_65.json
+    resolved_WW_WZ:
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_0_iter_42.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_1_iter_30.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_2_iter_59.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_3_iter_96.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_4_iter_71.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_5_iter_44.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_6_iter_46.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_7_iter_40.json
+      - ${config_dir:}/../bdt_22EElumi_v5_WWvsWZ_merged/bdt_wwvswz_resolved_mu_resolved_e_8_iter_47.json
+    boosted_mu:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_0_iter_187.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_1_iter_157.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_2_iter_168.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_3_iter_151.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_mu_4_iter_120.json
+    boosted_e:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_0_iter_130.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_1_iter_179.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_2_iter_120.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_3_iter_107.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_boosted_e_4_iter_154.json
+    resolved_e:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_0_iter_171.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_1_iter_189.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_2_iter_168.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_3_iter_185.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_e_4_iter_163.json
+    resolved_mu:
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_0_iter_223.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_1_iter_182.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_2_iter_154.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_3_iter_172.json
+      - ${config_dir:}/../bdt_withforwardqvg_fixssWW/bdt_resolved_mu_4_iter_201.json

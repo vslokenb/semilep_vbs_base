@@ -1,0 +1,33 @@
+# params/object_preselection_run3_2023.yaml
+# Run 3 (2023) copy of object_preselection_run2_v9.yaml. Two changes only:
+#   * Electron id mvaFall17V2Iso_WP90 -> mvaIso_WP90 (branch renamed in Run 3)
+#   * Jet puId block removed (Jet_puId does not exist in Run 3 NanoAOD)
+# params/object_preselection.yaml
+
+object_preselection:
+  Muon:
+    pt: 30
+    eta: 2.4
+    iso: 0.15
+    id: tightId
+  Jet:
+    dr_lepton: 0.4
+    pt: 30
+    eta: 4.7
+    jetId: 2
+    btag:
+      wp: L
+    # puId: removed -- Jet_puId does not exist in Run 3 NanoAOD
+  Electron:
+    pt: 38
+    eta: 2.5
+    iso: 0.06
+    id: cutBased_Medium  # workflow_run3_2023 selects cutBased>=3; drives sf_ele_id -> EGM "Medium" (was mvaIso_WP90)
+  FatJet:
+    dr_lepton: 0.8
+    pt: 200
+    jetId: 2
+    eta: 2.4
+    msd: 40
+
+  

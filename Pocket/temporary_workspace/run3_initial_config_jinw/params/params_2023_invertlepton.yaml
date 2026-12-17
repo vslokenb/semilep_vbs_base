@@ -1,0 +1,9 @@
+# params/params_2023_invertlepton.yaml (2026-12-14): cut-based ID -> EGM WP map needed by sf_ele_id with id cutBased_Veto
+# (same map as params_2023nonprompt.yaml; the PocketCoffea defaults only map the MVA IDs).
+lepton_scale_factors:
+  electron_sf:
+    id:
+      cutBased_Veto: Veto
+      cutBased_Loose: Loose
+      cutBased_Medium: Medium
+      cutBased_Tight: Tight

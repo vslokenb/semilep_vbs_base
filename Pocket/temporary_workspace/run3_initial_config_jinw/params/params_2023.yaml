@@ -1,0 +1,39 @@
+# params/params_2023.yaml
+#
+# 2023 (22Sep2023 data, Run3Summer23 / Run3Summer23BPix MC, NanoAODv12) settings
+# for the semileptonic VBS analysis, loaded after the generic run3 files.
+# 2023_preBPix = Run2023C, 2023_postBPix = Run2023D (BPix failure).
+#
+# Taken from the PocketCoffea_update defaults (not repeated here):
+#   lumi (PdmV: C 17960 pb-1, D 9680 pb-1), golden JSON (Cert_Collisions2023_366442_370790),
+#   pileup (LUM puWeights eraBC / eraD), JEC Summer23(BPix)Prompt23_V4 + JER
+#   Summer23Prompt23_RunCv1234_JRV3 / Summer23BPixPrompt23_RunD_JRV3 (new SF format ->
+#   needs PocketCoffea_update), jet veto maps Summer23(BPix)Prompt23_Run{C,D}_V1,
+#   electron ID/reco SFs (2023PromptC / 2023PromptD), b-tag WPs (btagPNetB).
+# Overridden below, as params_2024.yaml does for 2024: the SF paths matching our
+# lepton selections.
+
+lepton_scale_factors:
+  electron_sf:
+    # The selection is cut-based Medium (Electron.cutBased >= 3), so take the
+    # matching HLT SF path rather than the MVAiso80 default.
+    trigger_sf:
+      "2023_preBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23CSep23-Summer23-NanoAODv12,EGM,electronHlt.json.gz,2025-12-15}
+        path: HLT_SF_Ele30_MediumID
+      "2023_postBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23DSep23-Summer23BPix-NanoAODv12,EGM,electronHlt.json.gz,2025-12-15}
+        path: HLT_SF_Ele30_MediumID
+  muon_sf:
+    # MuonGood is tightId + pfRelIso04 < 0.15, i.e. the Tight PF isolation WP.
+    sf_name:
+      "2023_preBPix":
+        id: NUM_TightID_DEN_TrackerMuons
+        iso: NUM_TightPFIso_DEN_TightID
+        trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight
+      "2023_postBPix":
+        id: NUM_TightID_DEN_TrackerMuons
+        iso: NUM_TightPFIso_DEN_TightID
+        trigger: NUM_IsoMu24_DEN_CutBasedIdTight_and_PFIsoTight

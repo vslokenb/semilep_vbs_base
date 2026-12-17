@@ -1,0 +1,10 @@
+# This build fills a `variation` axis for data as well as MC (same structure as
+# the Run 2 v29-v31 outputs), but PocketCoffea's default style declares only
+# year+cat for data, so PlotManager raises
+#   ConfigKeyError: Missing key variation (categorical_axes_data.variation)
+# Declaring the axis here matches the style to the histograms actually produced.
+plotting_style:
+  categorical_axes_data:
+    year: years
+    cat: categories
+    variation: variations

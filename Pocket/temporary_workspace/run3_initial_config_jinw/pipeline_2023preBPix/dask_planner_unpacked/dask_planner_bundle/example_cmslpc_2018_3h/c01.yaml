@@ -1,0 +1,5 @@
+# c01: 600 workers, 1573 worker-hours, predicted wall 2.88 h
+group-samples:
+  # 6311 chunks, 1573 worker-hours, about 173 min
+  c01_g01:
+    - TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8

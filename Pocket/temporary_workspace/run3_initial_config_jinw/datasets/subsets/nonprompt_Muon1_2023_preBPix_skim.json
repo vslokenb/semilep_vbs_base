@@ -1,0 +1,41 @@
+{
+    "Muon1_2023_preBPix_EraC": {
+        "metadata": {
+            "das_names": "['/Muon1/Run2023C-22Sep2023_v1-v1/NANOAOD', '/Muon1/Run2023C-22Sep2023_v2-v1/NANOAOD', '/Muon1/Run2023C-22Sep2023_v3-v1/NANOAOD', '/Muon1/Run2023C-22Sep2023_v4-v2/NANOAOD']",
+            "sample": "Muon1",
+            "year": "2023_preBPix",
+            "isMC": "False",
+            "primaryDataset": "Muon1",
+            "era": "C",
+            "nevents": "8997291",
+            "size": "7501150993",
+            "isSkim": "True",
+            "skim_efficiency": "0.03900318995199347"
+        },
+        "files": [
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_1.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_2.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_3.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_4.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_5.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_6.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_7.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_8.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_9.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_10.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_11.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_12.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_13.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_14.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_15.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_16.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_17.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_18.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_19.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_20.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_21.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_22.root",
+            "root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim_run3_2023/Muon1_2023_preBPix_EraC/Muon1_2023_preBPix_EraC_23.root"
+        ]
+    }
+}

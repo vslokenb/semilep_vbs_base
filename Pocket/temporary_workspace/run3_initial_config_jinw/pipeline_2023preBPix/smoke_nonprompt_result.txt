@@ -1,0 +1,59 @@
+== 5 outputs in smoke_nonprompt_2023_preBPix
+dataset                                      initial      skim
+DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amc     10523      4447
+EGamma0_2023_preBPix_EraC                     858865    260641
+Muon0_2023_preBPix_EraC                       761577    341405
+TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8_2    240000     79067
+WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFX    385210     92172
+
+== fraction of each category kept by the lnujj skim (raw events | weighted)
+category                                 dataset                                   N  N_inskim    kept  kept_w
+baseline                                 DYto2L-2Jets_MLL-50_1J_TuneCP5_13p     4447      2217  0.4985  0.5102
+baseline                                 EGamma0_2023_preBPix_EraC            260641     33173  0.1273  0.1273
+baseline                                 Muon0_2023_preBPix_EraC              341405     28132  0.0824  0.0824
+baseline                                 TTtoLNu2Q_TuneCP5_13p6TeV_powheg-p    79067     75120  0.9501  0.9499
+baseline                                 WtoLNu-2Jets_1J_TuneCP5_13p6TeV_am    92172      8825  0.0957  0.0932
+qcd_enriched_30_deepmet_resolution_3j    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p        1         1  1.0000  1.0000
+qcd_enriched_30_deepmet_resolution_3j    EGamma0_2023_preBPix_EraC               930       893  0.9602  0.9602
+qcd_enriched_30_deepmet_resolution_3j    Muon0_2023_preBPix_EraC                 796       728  0.9146  0.9146
+qcd_enriched_30_deepmet_resolution_3j    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-p     2713      2713  1.0000  1.0000
+qcd_enriched_30_deepmet_resolution_3j    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_am       47        47  1.0000  1.0000
+qcd_enriched_35_deepmet_resolution_3j    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p        1         1  1.0000  1.0000
+qcd_enriched_35_deepmet_resolution_3j    EGamma0_2023_preBPix_EraC               926       893  0.9644  0.9644
+qcd_enriched_35_deepmet_resolution_3j    Muon0_2023_preBPix_EraC                 793       727  0.9168  0.9168
+qcd_enriched_35_deepmet_resolution_3j    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-p     2712      2712  1.0000  1.0000
+qcd_enriched_35_deepmet_resolution_3j    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_am       43        43  1.0000  1.0000
+qcd_enriched_40_deepmet_resolution_3j    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p        1         1  1.0000  1.0000
+qcd_enriched_40_deepmet_resolution_3j    EGamma0_2023_preBPix_EraC               913       887  0.9715  0.9715
+qcd_enriched_40_deepmet_resolution_3j    Muon0_2023_preBPix_EraC                 773       716  0.9263  0.9263
+qcd_enriched_40_deepmet_resolution_3j    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-p     2705      2705  1.0000  1.0000
+qcd_enriched_40_deepmet_resolution_3j    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_am       40        40  1.0000  1.0000
+qcd_enriched_45_deepmet_resolution_3j    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p        1         1  1.0000  1.0000
+qcd_enriched_45_deepmet_resolution_3j    EGamma0_2023_preBPix_EraC               872       851  0.9759  0.9759
+qcd_enriched_45_deepmet_resolution_3j    Muon0_2023_preBPix_EraC                 742       691  0.9313  0.9313
+qcd_enriched_45_deepmet_resolution_3j    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-p     2696      2696  1.0000  1.0000
+qcd_enriched_45_deepmet_resolution_3j    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_am       38        38  1.0000  1.0000
+
+   lowest kept fraction over FR categories with N>=20: 0.9146
+
+== DeepMET correction active? (baseline, per dataset)
+  DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_a raw: mean  22.23 GeV, <30 GeV 0.753 | corr: mean  23.28 GeV, <30 GeV 0.728
+  EGamma0_2023_preBPix_EraC                raw: mean  28.60 GeV, <30 GeV 0.569 | corr: mean  28.25 GeV, <30 GeV 0.574
+  Muon0_2023_preBPix_EraC                  raw: mean  32.79 GeV, <30 GeV 0.453 | corr: mean  32.49 GeV, <30 GeV 0.455
+  TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8 raw: mean  56.24 GeV, <30 GeV 0.236 | corr: mean  55.80 GeV, <30 GeV 0.236
+  WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnlo raw: mean  36.57 GeV, <30 GeV 0.406 | corr: mean  36.80 GeV, <30 GeV 0.398
+
+== loose / tight lepton entries per FR category (sum over datasets, unweighted-ish: histogram sum)
+  baseline                                 muon_loose=28494467.5  muon_tight=27044499.2  electron_loose=17256772.2  electron_tight=15727810.7
+  qcd_enriched_30_deepmet_resolution_3j    muon_loose=60266.5  muon_tight=48946.5  electron_loose=32597.9  electron_tight=29744.0
+  qcd_enriched_35_deepmet_resolution_3j    muon_loose=58212.6  muon_tight=47773.1  electron_loose=31290.2  electron_tight=28438.3
+  qcd_enriched_40_deepmet_resolution_3j    muon_loose=55210.7  muon_tight=44780.2  electron_loose=30129.3  electron_tight=27282.4
+  qcd_enriched_45_deepmet_resolution_3j    muon_loose=53084.8  muon_tight=43982.7  electron_loose=29977.9  electron_tight=27156.0
+
+== FR (tight/loose, raw data) all events vs events kept by the skim
+  Muon0    qcd_enriched_30_ loose    763 tight    471 FR=0.6173 | inskim loose    695 tight    445 FR=0.6403 | lost: loose 0.089 tight 0.055
+  Muon0    qcd_enriched_35_ loose    760 tight    468 FR=0.6158 | inskim loose    694 tight    444 FR=0.6398 | lost: loose 0.087 tight 0.051
+  Muon0    qcd_enriched_40_ loose    740 tight    457 FR=0.6176 | inskim loose    683 tight    436 FR=0.6384 | lost: loose 0.077 tight 0.046
+  EGamma0  qcd_enriched_30_ loose    849 tight    433 FR=0.5100 | inskim loose    813 tight    415 FR=0.5105 | lost: loose 0.042 tight 0.042
+  EGamma0  qcd_enriched_35_ loose    845 tight    431 FR=0.5101 | inskim loose    813 tight    415 FR=0.5105 | lost: loose 0.038 tight 0.037
+  EGamma0  qcd_enriched_40_ loose    832 tight    423 FR=0.5084 | inskim loose    807 tight    412 FR=0.5105 | lost: loose 0.030 tight 0.026

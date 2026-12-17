@@ -1,0 +1,63 @@
+# c01: 150 workers, 5350 worker-hours, predicted wall 39.44 h
+group-samples:
+  # 3947 chunks, 966 worker-hours, about 401 min
+  c01_g01:
+    - DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 3540 chunks, 866 worker-hours, about 362 min
+  c01_g02:
+    - TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+  # 2598 chunks, 636 worker-hours, about 270 min
+  c01_g03:
+    - DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 2312 chunks, 567 worker-hours, about 242 min
+  c01_g04:
+    - WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 1904 chunks, 466 worker-hours, about 202 min
+  c01_g05:
+    - WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 1686 chunks, 412 worker-hours, about 180 min
+  c01_g06:
+    - TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+  # 1293 chunks, 316 worker-hours, about 141 min
+  c01_g07:
+    - WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 659 chunks, 161 worker-hours, about 79 min
+  c01_g08:
+    - WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 516 chunks, 126 worker-hours, about 65 min
+  c01_g09:
+    - WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 514 chunks, 126 worker-hours, about 65 min
+  c01_g10:
+    - WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 497 chunks, 121 worker-hours, about 64 min
+  c01_g11:
+    - WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 488 chunks, 119 worker-hours, about 63 min
+  c01_g12:
+    - WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 754 chunks, 185 worker-hours, about 89 min
+  c01_g13:
+    - WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+    - WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  # 606 chunks, 148 worker-hours, about 74 min
+  c01_g14:
+    - DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+    - VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8
+  # 485 chunks, 118 worker-hours, about 62 min
+  c01_g15:
+    - TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+    - TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+    - WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8
+  # 726 chunks, 4 worker-hours, about 2 min
+  c01_g16:
+    - EGamma0
+  # 725 chunks, 4 worker-hours, about 2 min
+  c01_g17:
+    - EGamma1
+  # 612 chunks, 3 worker-hours, about 2 min
+  c01_g18:
+    - Muon1
+  # 612 chunks, 3 worker-hours, about 2 min
+  c01_g19:
+    - Muon0

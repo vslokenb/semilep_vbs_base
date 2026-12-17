@@ -1,0 +1,58 @@
+# params/params_2023nonprompt.yaml
+#
+# 2023 (22Sep2023 data, Run3Summer23 MC, NanoAODv12) settings for the nonprompt (fake-rate)
+# measurement, config_nonprompt_2023_preBPix.py. 2023 counterpart of params_2024nonprompt.yaml:
+# the lepton SFs evaluated on the LOOSE leptons of workflow_evaluate_2023 (MuonLoose: looseId,
+# no iso; ElectronLoose: cutBased >= 1, Veto). Loaded AFTER the generic run3 files.
+#
+# As in 2024, the weights are per event, so tight and loose leptons in the same category get the
+# same (loose) SF; the tight-vs-loose SF difference is covered by an uncertainty.
+#
+# Taken from the PocketCoffea (latest_poco) 2023 defaults, as params_2023.yaml does (not repeated):
+#   lumi 2023_preBPix C 17960 pb-1, golden JSON Cert_Collisions2023_366442_370790, pileup
+#   Collisions2023_366403_369802_eraBC, JEC/JER Summer23Prompt23, jet veto maps.
+# Verified 2026-12-10 that every SF name below exists in the 2023 CVMFS files.
+
+# The electron ID SF working point is taken from object_preselection.Electron.id:
+# cutBased_Veto -> EGM "Veto", matching ElectronLoose (cutBased >= 1).
+object_preselection:
+  Electron:
+    id: cutBased_Veto
+
+lepton_scale_factors:
+  electron_sf:
+    collection: ElectronLoose
+    # Cut-based ID -> EGM WorkingPoint name. The latest_poco defaults map only the MVA IDs
+    # (mvaIso_WP80 -> wp80iso, ...), so sf_ele_id raised "Missing key cutBased_Veto" on MC in the
+    # 2026-12-10 smoke test (Jin's PocketCoffea_update carries these). Names verified in
+    # EGM Run3-23CSep23-Summer23-NanoAODv12/2025-12-15/electron.json.gz.
+    id:
+      cutBased_Veto: Veto
+      cutBased_Loose: Loose
+      cutBased_Medium: Medium
+      cutBased_Tight: Tight
+    # No HLT SF exists for the Veto ID; HLT_SF_Ele30_LooseID (cut-based Loose) is the
+    # closest one (same choice as 2024).
+    trigger_sf:
+      "2023_preBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23CSep23-Summer23-NanoAODv12,EGM,electronHlt.json.gz,2025-12-15}
+        path: HLT_SF_Ele30_LooseID
+      "2023_postBPix":
+        name: Electron-HLT-SF
+        file: ${cvmfs:Run3-23DSep23-Summer23BPix-NanoAODv12,EGM,electronHlt.json.gz,2025-12-15}
+        path: HLT_SF_Ele30_LooseID
+  muon_sf:
+    collection: MuonLoose
+    # MuonLoose is looseId without an isolation cut: there is no isolation SF
+    # (sf_mu_iso is not in the weights). The loosest IsoMu24 SF provided by MUO is
+    # for Medium ID + Medium PF isolation (same choice as 2024).
+    sf_name:
+      "2023_preBPix":
+        id: NUM_LooseID_DEN_TrackerMuons
+        iso: NUM_LoosePFIso_DEN_LooseID
+        trigger: NUM_IsoMu24_DEN_CutBasedIdMedium_and_PFIsoMedium
+      "2023_postBPix":
+        id: NUM_LooseID_DEN_TrackerMuons
+        iso: NUM_LoosePFIso_DEN_LooseID
+        trigger: NUM_IsoMu24_DEN_CutBasedIdMedium_and_PFIsoMedium
