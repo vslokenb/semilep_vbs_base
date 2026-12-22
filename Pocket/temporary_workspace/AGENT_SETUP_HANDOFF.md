@@ -1,17 +1,29 @@
 # Handoff: the "workbook manager" pipeline agent, and how to rebuild its working area for a new user
 
-Written 2026-11-18 from the live state of user `vsloken-fnal`'s Purdue AF session.
+Written 2026-11-18 from the live state of user `vsloken-fnal`'s Purdue AF session. **Refreshed 2026-12-22 (CST)** for
+the Run-3 2023 workflow, the Claude skills repo, and the fork and workspace now being fully pushed.
 **Audience: a Claude Code agent** setting up an identical area for a different user.
 Placeholders: `<user>` = the new user's Purdue username (`whoami`), `<uid>` = `id -u`.
+Times in this file are US Central (CST).
+
+There are two workflows. Set up §3 for either one; §5 adds what Run 3 needs on top.
+
+| Workflow | Status | Operator doc | Claude skills |
+|---|---|---|---|
+| **Run 2 UL** (`config_validation` / `config_inverted`, v31) | complete | `PIPELINE_RUNBOOK.md` | `pocketcoffea-af-pipeline-ops`, `nonprompt-estimate-per-era` |
+| **Run 3 2023** (preBPix / postBPix, `run3_initial_config_jinw/`) | in progress | `run3_initial_config_jinw/pipeline_2023preBPix/CHECKLIST_2023preBPix.md` | `run3-2023-campaign-ops`, `run3-2023-config-family`, `run3-skims-and-datasets`, `run3-collaborator-inputs-fetch` |
 
 Read these first, in this order. They hold the measured details; this file only links them together:
-1. `~/.claude/CLAUDE.md`: Purdue AF platform rules (quotas, storage visibility, Dask Gateway, proxies).
-2. `PIPELINE_RUNBOOK.md`: the operator runbook the agent runs (grouping, cluster sizing, failure modes, rules of engagement).
-3. `GRID_WORKFLOW_NOTES.txt`: lessons measured over the v29/v30 campaigns (the `-ps` verdict, the GIL, retries, XRootD limits, gateway hostname drift).
-4. `SHIPPING_MANIFEST.md`: every param, SF and dataset file the two production configs depend on.
-5. `V28_COMBINE_HANDOFF.md`: output format for downstream consumers.
+1. `/etc/claude-code/CLAUDE.md`: Purdue AF platform rules (quotas, storage visibility, Dask Gateway, proxies). It is
+   organization-managed and loaded in every AF session, so the new user already has it (copy in `handoff/claude_config/`).
+2. The skill `vbs-workspace-conventions` (§3.10): envs, paths, era and category names, blinding, safety rules.
+3. `PIPELINE_RUNBOOK.md`: the Run-2 operator runbook (grouping, cluster sizing, failure modes, rules of engagement).
+4. `GRID_WORKFLOW_NOTES.txt`: lessons measured over the v29/v30 campaigns (the `-ps` verdict, the GIL, retries, XRootD limits, gateway hostname drift).
+5. `SHIPPING_MANIFEST.md`: every param, SF and dataset file the two Run-2 production configs depend on.
+6. `V28_COMBINE_HANDOFF.md`: output format for downstream consumers.
+7. For Run 3: `run3_initial_config_jinw/pipeline_2023preBPix/CHECKLIST_2023preBPix.md` (§5).
 
-All are in `/work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace`.
+All are in `/work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace` (and in git).
 
 ---
 
@@ -22,7 +34,7 @@ All are in `/work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace
 | Job name | "Launch agent for pipeline runbook" (Claude Code background job `aa588e05`) |
 | Started | 2026-09-03, cwd `/home/vsloken-fnal`, permission mode `auto`, effort `high` |
 | Mandate | Run the process in `PIPELINE_RUNBOOK.md`: launch PocketCoffea campaigns on Dask Gateway, monitor them, diagnose failures, relaunch, keep the notes and runbook up to date |
-| Current campaign | **v31**: full Run 2 × (`config_validation.py`, `config_inverted.py`), with the `bdt_nov13` 10-fold BDTs and the `workflow_v9` jetcentral1..4 patch |
+| Campaign | **v31**: full Run 2 × (`config_validation.py`, `config_inverted.py`), with the `bdt_nov13` 10-fold BDTs and the `workflow_v9` jetcentral1..4 patch. Complete; the job finished 2026-12-11. The Run-3 2023 campaign is driven by a separate session (§5). |
 | Hard rules | Known code bugs: stop and report, never fix (configs and workflow are user-owned). Never delete completed outputs. Kill the process tree before stopping the cluster. One Dask cluster per user. Use `query_storage_usage` before large writes. |
 
 ### Tools it uses (counted from the session transcript)
@@ -54,22 +66,28 @@ Global allowlist (`~/.claude/settings.json`) pre-approves `ps`, `tail`, `find`, 
 | `watch_v30_year.sh` | Read-only watcher (never kills or deletes). Alerts when a dataset is written or fails, and when the chain exits. Expires after 24 h by default and must be re-armed. Its first "ALERT" on startup is cosmetic. |
 | `custom_v30_2018.yaml` | Run options in use: 50 workers × 1 core × 6 GiB, chunksize 20000, tree-reduction 4, retries 3 |
 
-## 2. Status at 2026-11-18 17:22 UTC
+## 2. Status at 2026-12-22 11:26 CST
 
-Chain `run_v31_all.sh` (PID 743631) is **running**. Watcher `watch_v30_year.sh` is armed for 2017.
+**Run 2 (v31): complete.** Every era has all its dataset outputs, and each validation directory holds exactly one merged
+nonprompt file `nonp_*.coffea`:
 
-| Era | validation | inverted |
+| Era | `v31_validation_<era>` | `v31_inverted_<era>` |
 |---|---|---|
-| 2016_PreVFP | ✅ 55/55 (5.5 GB) | ✅ 55/55 (128 MB) |
-| 2016_PostVFP | ✅ 51/51 (5.4 GB) | ✅ 51/51 (112 MB) |
-| 2017 | ⏳ **52/55**, attempt 2 (`ttWJets` in flight, then the 2 capped ttbar) | pending, 0/55 |
-| 2018 | pending, 0/53 | pending, 0/53 |
+| 2016_PreVFP | 55 + nonp | 56 |
+| 2016_PostVFP | 51 + nonp | 52 |
+| 2017 | 55 + nonp | 56 |
+| 2018 | 53 + nonp | 54 |
 
-Overall: 264 of 428 dataset outputs, about 17 GB. VOMS proxy at `/work/users/vsloken-fnal/x509up_u2070155` has ~53 h left (192464 s at the time of writing). 2018 will likely outlast it, so renew it before 2018 starts.
+During the campaign, a single `scheduler-connection-lost` killed the Dask client (17 Nov). Under `-ps` that made every
+remaining dataset fail instantly with `ClosedClientError`, and the attempt-2 retry recovered them. The chain still does
+not abort on `ClosedClientError`.
 
-There has been one real fault since launch. On 17 Nov a single `scheduler-connection-lost` killed the Dask client. Under `-ps` the loop then failed the remaining 50 datasets in seconds with `ClosedClientError`, which inflated the cumulative fail count to 54. Attempt 2 recovered them. The suggested improvement, not yet implemented: abort an invocation as soon as a `ClosedClientError` appears.
+**Run 3 (2023 preBPix): running** in a separate session (job `efec2b58`, "semilep 2023prebpix pipeline setup"). It was
+last reported as "20/20 control regions done; W 1J stitch at 76%"; the current driver is `pipeline_2023preBPix/chain_j50eta13.sh`.
+postBPix has its framework and local smoke tests only. The live status and run log are sections E–L of the checklist.
 
-Previous agent jobs in this area (all finished): config-validation file tracing (`environment.yml`, `SHIPPING_MANIFEST.md`), cross-section fixes, v30 working-point audit, `bdt_nov13` classifier swap, the JES patch trace, CR outlier scan.
+**Code state:** everything production reads is committed and pushed. The exceptions are the Run-3 PocketCoffea branch
+and the skills repo (§3.3, §3.10).
 
 ---
 
@@ -78,16 +96,19 @@ Previous agent jobs in this area (all finished): config-validation file tracing 
 ### 3.0 Accounts and credentials (the user must do these; an agent cannot)
 - Purdue AF account, plus a CMS VO membership with a grid certificate installed in `~/.globus/`.
 - Read access to `root://cmseos.fnal.gov//eos/uscms/store/group/lnujj/semilep_vbs_skim/`. All 2407 dataset file entries point there. **XCache does not serve these group skims.**
-- GitHub access to `vslokenb/semilep_vbs_base` (private, SSH) and `vslokenb/PocketCoffea` (branch `nonprompt`).
+- GitHub access to `vslokenb/semilep_vbs_base` (private, SSH) and `vslokenb/PocketCoffea` (branches `nonprompt` and, for Run 3, `nonprompt-upstream-20261210`).
+- For Run 3 only: inputs that only Jin has (BDT directories, tagger SFs, era correction JSONs) come from his lxplus/AFS area, so the user needs lxplus access (§5).
 - An AF session sized for a client process (a few cores is fine; the work runs on gateway workers). The Purdue AF MCP server is preconfigured in AF sessions.
 
 ### 3.1 Directory layout (everything under `/work`, never `/home`)
 ```
 /work/users/<user>/
-├── envs/my-env/                     # conda env (Python 3.11)
-├── latest_poco/PocketCoffea/        # fork checkout, on PYTHONPATH (shadows the pip install)
-├── semilep_vbs_base/Pocket/temporary_workspace/   # analysis workspace = cwd for all runs
-└── x509up_u<uid>                    # worker-visible proxy copy
+├── envs/my-env/                                  # conda env (Python 3.11)
+├── latest_poco/PocketCoffea/                     # fork, branch nonprompt: Run 2 (on PYTHONPATH)
+├── latest_poco/PocketCoffea_upstream_20261210/   # fork + upstream main, branch nonprompt-upstream-20261210: Run 3 (POCO=)
+├── claude-skills/                                # Claude skills repo, symlinked into ~/.claude/skills (§3.10)
+├── semilep_vbs_base/Pocket/temporary_workspace/  # analysis workspace = cwd for all runs
+└── x509up_u<uid>                                 # worker-visible proxy copy
 ```
 
 ### 3.2 Runtime environment: host → apptainer → conda env → Dask workers
@@ -130,11 +151,10 @@ apptainer exec -B /work/users/<user>/ -B /cvmfs -B /tmp "$IMG" bash -lc '
   source /usr/local/etc/profile.d/conda.sh
   conda env create -p /work/users/<user>/envs/my-env -f <workspace>/environment.yml
   conda activate /work/users/<user>/envs/my-env
-  conda install -y -c conda-forge xrootd=5.9.2        # NOT in environment.yml, but required
   pip install -e /work/users/<user>/latest_poco/PocketCoffea
 '
 ```
-- **The `environment.yml` gap.** `xrootd` (the `XRootD` Python bindings, plus the `xrdfs`/`xrdcp` binaries the env puts on `PATH`) is conda-installed in the running env but missing from the spec. Without it, uproot cannot open the `root://cmseos.fnal.gov` inputs. Add it to `environment.yml` as well.
+- `environment.yml` now includes `xrootd=5.9.2` (added 2026-11-20). It provides the `XRootD` Python bindings and `xrdfs`/`xrdcp`, without which uproot cannot open the `root://cmseos.fnal.gov` inputs. If an older copy of the spec lacks it, `conda install -c conda-forge xrootd=5.9.2`.
 - Versions in the running env:
 
   | package | version |
@@ -179,37 +199,63 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_TH
 - Workers do **not** run in the apptainer image, and they don't inherit the session environment.
 - `executors_purdue_af.py` creates the cluster with `conda_env=<my-env path>` and forwards only an allowlist of variables:
   - `NB_UID`, `NB_GID`, `PYTHONPATH`, `LD_LIBRARY_PATH`, `X509_CERT_DIR`, `PATH`, `X509_USER_PROXY`
-  - plus the `OMP_*` thread variables, which come from the local patch in §3.3
+  - plus the `OMP_*` thread variables, added by the Purdue commit on the fork (§3.3)
 - So everything a worker needs must be on `/work` (or `/depot`/`/cvmfs`): the env, the `latest_poco` code, the workspace (`workflow_v9` is shipped by value with cloudpickle, but params, SF and BDT files are read from disk) and the proxy.
 - `custom-setup-commands` in the YAMLs is **ignored** by `dask@purdue-af`.
 - Gateway limits: at most 64 cores and 64 GiB per worker, one cluster per user.
 
-### 3.3 PocketCoffea fork, with two patches that are not pushed
+### 3.3 PocketCoffea fork (Run 2; all patches now pushed)
 ```bash
 cd /work/users/<user>/latest_poco
-git clone -b nonprompt https://github.com/vslokenb/PocketCoffea.git
-cd PocketCoffea && git checkout a4704f09      # validated commit
+git clone -b nonprompt git@github.com:vslokenb/PocketCoffea.git
+cd PocketCoffea && git checkout 9dae4ca6      # production commit (2026-12-14)
 pip install -e .                              # into my-env
 ```
-The running checkout has **uncommitted** changes that the pinned commit does not include. Apply them by hand, or copy them from `/work/users/vsloken-fnal/latest_poco/PocketCoffea` (`git diff > patch`):
-1. `pocket_coffea/executors/executors_purdue_af.py`: add `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS`, `MKL_NUM_THREADS`, `NUMEXPR_NUM_THREADS` and `VECLIB_MAXIMUM_THREADS` to the `propagate_env` allowlist. Without them, BLAS takes about 22 threads per task.
-2. `pocket_coffea/scripts/runner.py` (`-ps` branch): `adapted_chunksize = max(adapted_chunksize, 5000)` and pass `chunksize=adapted_chunksize` to `get_runner`. Upstream computes the adapted value but then passes the unadapted one.
+`9dae4ca6` already contains the two Purdue fixes, committed as `6cd0912e` "Purdue AF: cap per-task threads on workers
+and use the adapted chunksize". Nothing needs to be applied by hand, and `handoff/patches/pocketcoffea_purdue_af.patch`
+is now for reference only. The two fixes:
+1. `executors_purdue_af.py` forwards `OMP_NUM_THREADS` and the other thread variables to workers. Without them, BLAS
+   takes about 22 threads per task. This one only matters for `dask@purdue-af`.
+2. `runner.py` (`-ps` path) uses the adapted chunk size, with a floor of 5000 events. It works on any executor; it is a
+   speedup only and does not change results.
 
-A cleaner option is to ask the original user to commit and push these to the fork first. Verify which code actually executes:
-`python -c "import pocket_coffea.scripts.runner as m; print(m.__file__)"` should print the `latest_poco` path.
+The branch also has the cut-based electron ID commits (`e117ec73`, `fd1114fa`) and the JERC SF-layout fix (`a4704f09`).
+Check which code actually runs: `python -c "import pocket_coffea.scripts.runner as m; print(m.__file__)"` should print
+the `latest_poco` path.
 
-### 3.4 Analysis workspace (the working tree, not a git clone)
-`git clone git@github.com:vslokenb/semilep_vbs_base.git` **does not reproduce the running state.** The repo has about 900 uncommitted or untracked paths. Those that matter for v31:
-- modified: `workflow_v9.py` (jetcentral1..4 patch), `config_validation.py`, `config_inverted.py`, `params/classifiers.yaml`
-- untracked: `bdt_nov13/` (12 MB, the 40 BDT models that `classifiers.yaml` points to)
+**Run 3 uses a different checkout.** It is the branch `nonprompt-upstream-20261210` (the fork merged with upstream main
+on 2026-12-10, for the newest lepton/EGM/MUO/JME tags), checked out as a git worktree at
+`latest_poco/PocketCoffea_upstream_20261210`. **As of this refresh, that branch exists only in
+`vsloken-fnal`'s local repository and is not on GitHub.** Ask the owner to push it first:
+```bash
+git -C /work/users/vsloken-fnal/latest_poco/PocketCoffea_upstream_20261210 push -u origin nonprompt-upstream-20261210
+```
+Then:
+```bash
+git -C /work/users/<user>/latest_poco/PocketCoffea worktree add ../PocketCoffea_upstream_20261210 nonprompt-upstream-20261210
+```
+Run 3 selects it with `POCO=` (§5); don't `pip install` it over the Run-2 checkout.
 
-Two ways to get the exact state:
-- **(a) preferred:** ask the original user to commit and push the v31 state, then clone it. Or
-- **(b)** copy the tree: `rsync` is not installed on the AF, so use `cp -a` and exclude outputs. Copy the code, `params/`, `datasets/`, `bdt_nov13/`, the SF files listed in `SHIPPING_MANIFEST.md`, the run, watch and missing scripts, and the option YAMLs. **Do not copy** `v2*_*/`, `v3*_*/`, `*.coffea`, `*.root` outputs or `logs/`. The workspace holds tens of GB of past outputs, and `/work` has a 100 GB quota. This copies from another user's directory, which is read-only for you; get the owner's consent first.
+### 3.4 Analysis workspace (a plain git clone now works)
+```bash
+cd /work/users/<user> && git clone git@github.com:vslokenb/semilep_vbs_base.git
+```
+- **Run 2:** commit `ed545b3` (2026-11-20) added everything the Run-2 production configs read: the `bdt_nov13/` models,
+  all `${config_dir:}`-referenced SF/correction files, the dataset JSONs, the v31 configs and workflows, the run
+  scripts and run-option YAMLs, and the docs. It was verified from a fresh clone: all 160 classifier paths resolved,
+  and the same 214 datasets loaded as in the live area.
+- **Run 3:** commit `81624d6` (2026-12-16) backed up the 2023 setup: `run3_initial_config_jinw/` (configs, workflows,
+  `pipeline_2023preBPix/` scripts and checklist, params, datasets, BDT directories) plus the derived correctionlib inputs
+  (DeepMET xy and recoil, boosted-control fat-jet SFs, the 2023 preBPix fake-lepton weights).
+- **Not in git:** `.coffea` outputs, plots and logs. Don't copy outputs from another user's area without the owner's
+  consent; `/work` has a 100 GB quota.
 
 The param YAMLs use `${config_dir:}`, so the tree can be moved anywhere without editing paths.
 
-**Known open issue:** `params/pileup.yaml` points 2017 at `${config_dir:}/puWeights_17.json`, which **does not exist**. Candidates are `params/puWeights_2017.json` and `puWeights.json.gz`. The v31 2017 pass is producing outputs anyway, so check whether that entry is actually read before relying on it, and ask the user which file is intended.
+**Known open issue (Run 2):** the first line of `params/pileup.yaml` reads `pileupJSONfiles::` (two colons), so
+PocketCoffea never reads that block. 2017 therefore runs with the default pileup weights, and the referenced
+`puWeights_17.json` (which does not exist) is never opened. Fixing it means removing the extra colon and choosing the
+2017 file (`params/puWeights_2017.json` or `puWeights.json.gz`). That changes the physics, so it is the user's decision.
 
 ### 3.5 Hardcoded paths to rewrite for `<user>`
 These scripts embed `/work/users/vsloken-fnal` and `x509up_u2070155`:
@@ -261,6 +307,23 @@ The executor refuses a proxy outside `/work` or `/depot`. A stale proxy fails wi
 - Copy `~/.claude/settings.json`'s `permissions.allow` list (§1).
 - Launch the agent as a background job with `--permission-mode auto --effort high`, cwd set to the workspace. Point it at `PIPELINE_RUNBOOK.md` and this file.
 - Have it validate corrections before the first launch (runbook §7). A name mismatch fails on the first chunk of every group and looks like a total outage.
+- Install the Claude skills (§3.10). They carry most of the operational knowledge, and an agent with them loaded needs
+  far less of this document.
+- Times in status reports should be US Central (`TZ=America/Chicago`). Since 2026-12-14 the workspace scripts print
+  CST/CDT; logs written before that date are UTC.
+
+### 3.10 Claude skills repo
+`/work/users/vsloken-fnal/claude-skills/` holds 25 skills distilled from the working sessions. The latest commit is
+`ba38c05` (2026-12-22), which added the four `run3-*` skills and Run-3 notes in five others. Start with
+`vbs-workspace-conventions`; its last table indexes every other skill by task.
+```bash
+/work/users/<user>/claude-skills/install.sh          # symlinks every skill into ~/.claude/skills
+```
+- **The repo has no git remote.** To give a new user the skills, copy it with the owner's consent
+  (`cp -a /work/users/vsloken-fnal/claude-skills /work/users/<user>/`), or ask the owner to push it to GitHub and clone it.
+- The skills hard-code `vsloken-fnal` paths and its proxy UID. Rewrite them the same way as §3.5:
+  `grep -rl "vsloken-fnal\|2070155" /work/users/<user>/claude-skills/skills`.
+- Some skills hold dated "Reference values". Treat those as snapshots, not current facts.
 
 ## 4. Smoke test before a full campaign
 1. `query_storage_usage`: confirm `/work` headroom. A full v31 campaign is about 23 GB of histograms; columnar configs are far larger (2.2 KB/event).
@@ -270,3 +333,38 @@ The executor refuses a proxy outside `/work` or `/depot`. A stale proxy fails wi
    `bash run_inside_v30.sh config_validation.py smoke_test <one_dataset_key> custom_v30_2018.yaml 5 "" 2018`.
    Then confirm `smoke_test/output_<key>.coffea` exists. Don't use `-t/--test` timings to estimate throughput; they understate it about 5×.
 5. Launch the chain with `nohup`, start the watcher, and include **log mtime age** in every status check. Launch hangs and hung workers look healthy on every other signal.
+
+---
+
+## 5. Run 3 (2023 preBPix / postBPix): what to add on top of §3
+
+The Run-3 workflow reuses the §3 stack: the apptainer image, `my-env`, the proxy on `/work` and the gateway override.
+It differs in four ways:
+
+| | Run 2 | Run 3 2023 |
+|---|---|---|
+| Configs | `config_validation.py`, `config_inverted.py` | `run3_initial_config_jinw/config_semilep_evaluateMC_2023_<era>_v2_blinded_{nominal,fullvar}[_stitch].py`, `config_invertlepton_2023_*`, `config_nonprompt_2023_*`, `config_QCD_VR_*`, `config_METcorr*_2023_*` (naming and lineage: skill `run3-2023-config-family`) |
+| PocketCoffea | `latest_poco/PocketCoffea` (`nonprompt`) on `PYTHONPATH` | `POCO=latest_poco/PocketCoffea_upstream_20261210` for main/stitch/inverted/VR/fullvar and post-processing. The FR measurement, `preflight.py` and the build tests still use the Run-2 checkout. |
+| Driver | `run_v31_all.sh` → `run_v30_year.sh`, per-dataset `-ps` | `pipeline_2023preBPix/run_planned.sh`: planner-grouped (`pipeline_2023preBPix/planner/plan_scaling.py`), `group-samples` packing, pass 0 at 150 workers, then retry passes at 75; chained by `chain_*.sh` |
+| Inputs | all in git | Collaborator files come from Jin's lxplus/AFS area via `fetch_jinw_v2.sh`, `fetch_jinw_postbpix_inputs.sh` and `fetch_from_lxplus.sh` (skill `run3-collaborator-inputs-fetch`). Skims and datasets: `datasets/skimmed_2023.json` (skill `run3-skims-and-datasets`). |
+
+Setup steps, in order:
+1. Do §3 completely, including the Run-3 worktree in §3.3 and the skills in §3.10.
+2. In `run3_initial_config_jinw/pipeline_2023preBPix/`, rewrite the hard-coded `vsloken-fnal` paths and proxy UID (§3.5 grep).
+3. Run the preflight check:
+   `my-env python pipeline_2023preBPix/preflight.py --stage main` (and `--stage metxy` / `--stage metrecoil` if those
+   stages are rerun). It writes `preflight_status_<stage>.md` and lists blockers: proxy, fork functions, params files,
+   DeepMET JSONs, BDT directories.
+4. Resolve the blockers. Missing collaborator files have to be fetched from lxplus. **Not on disk anywhere:**
+   `bdt_22EElumi_v5_cuttau21p45_WV_WvsQCD/` (35 models referenced by Jin's params) and some `/afs/.../jinw/...` model
+   folders. Only Jin can supply them. Don't substitute the Run-2 `output_boosted_control_*` SFs for the 2022/2023 ones.
+5. Run the build test and the 1-chunk smoke test, then launch with `run_planned.sh` as skill `run3-2023-campaign-ops`
+   describes. One Dask cluster per user, so never launch while another campaign is running.
+6. Keep `CHECKLIST_2023preBPix.md` up to date (sections A–L and the run log). The user asked for it to be maintained
+   as the living record.
+
+Rules specific to Run 3:
+- The signal regions are blinded (`*_blinded_*` configs).
+- Use the planner driver, not a per-dataset loop: `nevents` in `skimmed_2023.json` is post-skim, and the per-dataset driver was measured at about 80 h for main at 75 workers. A heavy group takes 2.5–3 h at about 75 workers.
+- Never edit Jin's files (configs, workflows, params). Copy, rename, and put a dated comment at the top saying what changed. Newest-tag overrides go in `params/params_2023_latest_overrides.yaml`, which loads last.
+- `--limit-files` is for preliminary iterations only, not for the production pass.
