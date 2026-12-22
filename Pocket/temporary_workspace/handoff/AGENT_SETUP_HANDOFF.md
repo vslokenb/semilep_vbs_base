@@ -86,8 +86,8 @@ not abort on `ClosedClientError`.
 last reported as "20/20 control regions done; W 1J stitch at 76%"; the current driver is `pipeline_2023preBPix/chain_j50eta13.sh`.
 postBPix has its framework and local smoke tests only. The live status and run log are sections E–L of the checklist.
 
-**Code state:** everything production reads is committed and pushed. The exceptions are the Run-3 PocketCoffea branch
-and the skills repo (§3.3, §3.10).
+**Code state:** everything production reads is committed and pushed, including the Run-3 PocketCoffea branch. The
+exception is the skills repo, which has no remote (§3.10).
 
 ---
 
@@ -225,12 +225,7 @@ the `latest_poco` path.
 
 **Run 3 uses a different checkout.** It is the branch `nonprompt-upstream-20261210` (the fork merged with upstream main
 on 2026-12-10, for the newest lepton/EGM/MUO/JME tags), checked out as a git worktree at
-`latest_poco/PocketCoffea_upstream_20261210`. **As of this refresh, that branch exists only in
-`vsloken-fnal`'s local repository and is not on GitHub.** Ask the owner to push it first:
-```bash
-git -C /work/users/vsloken-fnal/latest_poco/PocketCoffea_upstream_20261210 push -u origin nonprompt-upstream-20261210
-```
-Then:
+`latest_poco/PocketCoffea_upstream_20261210`. The branch was pushed to the fork on 2026-12-22 (head `395ec3e4`). Set it up with:
 ```bash
 git -C /work/users/<user>/latest_poco/PocketCoffea worktree add ../PocketCoffea_upstream_20261210 nonprompt-upstream-20261210
 ```

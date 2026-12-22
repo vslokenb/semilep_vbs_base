@@ -41,4 +41,4 @@ remote**, so copy it with the owner's consent and run its `install.sh`; see `AGE
 2. Install the Claude skills (§3.10).
 3. Run the environment check (§3.7), then the smoke test (§4).
 4. Launch a campaign: Run 2 follows `PIPELINE_RUNBOOK.md` §4. Run 3 follows `AGENT_SETUP_HANDOFF.md` §5 and skill `run3-2023-campaign-ops`.
-5. Before Run 3, the owner must push the PocketCoffea branch `nonprompt-upstream-20261210`, which is local-only as of 2026-12-22 (§3.3).
+5. Run 3 needs the PocketCoffea branch `nonprompt-upstream-20261210` (on the fork since 2026-12-22, head `395ec3e4`) as a second checkout (§3.3).
