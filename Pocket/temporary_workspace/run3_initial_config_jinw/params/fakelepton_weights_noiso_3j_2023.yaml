@@ -131,19 +131,19 @@ fakeleptonweights:
         - electron_pt_eta_weights_qcd_enriched_35_deepmet_resolution_3j_nominal
       contamination_down:
         - electron_pt_eta_weights_qcd_enriched_35_deepmet_resolution_3j_nominal
-  # 2026-12-15, user: postBPix uses the SAME FR as preBPix for now (no postBPix FR measurement) -- approximation.
+  # 2026-12-16: postBPix FR MEASURED (config_nonprompt_2023_postBPix.py, unskimmed, data full, prompt MC 30 files/sample)
   2023_postBPix:
     Muon:
       file:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_kin_up:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_kin_down:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_contamination_up:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_contamination_up_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_contamination_up_2023_postBPix.root
       file_contamination_down:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_contamination_down_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_contamination_down_2023_postBPix.root
       nominal:
       - muon_pt_eta_weights_qcd_enriched_35_deepmet_resolution_3j_nominal
       kin_up:
@@ -156,15 +156,15 @@ fakeleptonweights:
       - muon_pt_eta_weights_qcd_enriched_35_deepmet_resolution_3j_nominal
     Electron:
       file:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_kin_up:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_kin_down:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_2023_postBPix.root
       file_contamination_up:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_contamination_up_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_contamination_up_2023_postBPix.root
       file_contamination_down:
-      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_preBPix/lepton_weights_contamination_down_2023_preBPix.root
+      - /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw/fr_2023_postBPix/lepton_weights_contamination_down_2023_postBPix.root
       nominal:
       - electron_pt_eta_weights_qcd_enriched_35_deepmet_resolution_3j_nominal
       kin_up:

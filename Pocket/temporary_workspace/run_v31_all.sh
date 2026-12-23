@@ -10,8 +10,8 @@ export TT_CAP=${TT_CAP:-25}
 export PREFIX=v31
 PY=/work/users/vsloken-fnal/envs/my-env/bin/python3.11
 for Y in 2016_PreVFP 2016_PostVFP 2017 2018; do
-  echo "########## ERA $Y  $(date -u +'%m-%d %H:%M') ##########"
-  TS=$(date -u +%Y%m%d_%H%M%S)
+  echo "########## ERA $Y  $(TZ=America/Chicago date +'%m-%d %H:%M %Z') ##########"
+  TS=$(TZ=America/Chicago date +%Y%m%d_%H%M%S)
   RUNLOG="logs/run_v31_${Y}_${TS}.log"
   echo "$RUNLOG" > .current_log_v30
   YEAR=$Y ./run_v30_year.sh > "$RUNLOG" 2>&1

@@ -12,7 +12,7 @@ MAX_MIN=${1:-1440}
 DEADLINE=$(( $(date +%s) + MAX_MIN*60 ))
 VAL="${PREFIX}_validation_${YEAR}"; INV="${PREFIX}_inverted_${YEAR}"
 LOG=$(cat .current_log_v30)
-say(){ echo "[$(date -u +'%m-%d %H:%M:%S')] $*"; }
+say(){ echo "[$(TZ=America/Chicago date +'%m-%d %H:%M:%S %Z')] $*"; }
 count(){ ls -1 "$VAL"/output_*.coffea "$INV"/output_*.coffea 2>/dev/null | wc -l; }
 LAST_OK=$(count); LAST_FAIL=0
 say "watching $LOG  year=$YEAR chain=$CHAIN  (start: $LAST_OK outputs)"

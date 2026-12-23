@@ -1,0 +1,10 @@
+CR data: post/pre / lumi ratio, with the preselection on CORRECTED vs UNCORRECTED DeepMET (MET>30, mT<185)
+category           corr: pre    post  /lumi | raw: pre    post  /lumi | raw/corr pre  post
+resolved_mu_WCR        21277   12640  1.102 |    21314   12750  1.110 |     1.002 1.009
+resolved_e_WCR         18376   10511  1.061 |    18455   10581  1.064 |     1.004 1.007
+boosted_mu_WCR          1465     816  1.033 |     1476     814  1.023 |     1.008 0.998
+boosted_e_WCR           1264     724  1.063 |     1275     738  1.074 |     1.009 1.019
+resolved_mu_TTCR       29330   16164  1.023 |    29347   16187  1.023 |     1.001 1.001
+resolved_e_TTCR        20373   10927  0.995 |    20466   10930  0.991 |     1.005 1.000
+boosted_mu_TTCR         2551    1311  0.954 |     2561    1322  0.958 |     1.004 1.008
+boosted_e_TTCR          1894     992  0.972 |     1904     990  0.965 |     1.005 0.998

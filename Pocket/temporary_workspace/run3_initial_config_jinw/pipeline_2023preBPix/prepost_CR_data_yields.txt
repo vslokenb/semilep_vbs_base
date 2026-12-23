@@ -1,0 +1,17 @@
+2023 CR data yields (v2 selection, stream-matched), post/pre vs lumi ratio 0.539
+category             preBPix  postBPix  post/pre   /lumi
+resolved_mu_WCR        21277     12640     0.594   1.102
+resolved_e_WCR         18376     10511     0.572   1.061
+boosted_mu_WCR          1465       816     0.557   1.033
+boosted_e_WCR           1264       724     0.573   1.063
+resolved_mu_TTCR       29330     16164     0.551   1.023
+resolved_e_TTCR        20373     10927     0.536   0.995
+boosted_mu_TTCR         2551      1311     0.514   0.954
+boosted_e_TTCR          1894       992     0.524   0.972
+all mu CRs             54623     30931     0.566   1.051
+all e CRs              41907     23154     0.553   1.025
+
+cutflow (all streams):
+   initial  pre    39326740 post    20027968 ratio 0.509 (/lumi 0.945)
+   skim     pre    37083580 post    18967488 ratio 0.511 (/lumi 0.949)
+   presel   pre     9419508 post     4989295 ratio 0.530 (/lumi 0.983)

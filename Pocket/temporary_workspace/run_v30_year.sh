@@ -39,14 +39,14 @@ run_pass() {   # $1=config  $2=outdir
     local NOTT TT
     NOTT=$(echo "$MISS" | tr ',' '\n' | grep -v '^TT' | paste -sd, -)
     TT=$(echo "$MISS"   | tr ',' '\n' | grep    '^TT' | paste -sd, -)
-    echo "=== $CFG | $YEAR | attempt $ATTEMPT | $NMISS left (non-tt=$(echo "$NOTT" | tr ',' '\n' | grep -c .), tt=$(echo "$TT" | tr ',' '\n' | grep -c .) capped at ${TT_CAP}) | $(date -u +'%m-%d %H:%M') ==="
+    echo "=== $CFG | $YEAR | attempt $ATTEMPT | $NMISS left (non-tt=$(echo "$NOTT" | tr ',' '\n' | grep -c .), tt=$(echo "$TT" | tr ',' '\n' | grep -c .) capped at ${TT_CAP}) | $(TZ=America/Chicago date +'%m-%d %H:%M %Z') ==="
     if [ -n "$NOTT" ]; then
       stop_clusters
       apptainer exec "${BINDS[@]}" "$IMG" bash "$WORKDIR/run_inside_v30.sh" "$CFG" "$OUT" "$NOTT" "$OPTS" "$SCALEOUT" "" "$YEAR"
       stop_clusters
     fi
     if [ -n "$TT" ]; then
-      echo "=== $CFG | ttbar pass | --limit-files $TT_CAP | $(date -u +'%m-%d %H:%M') ==="
+      echo "=== $CFG | ttbar pass | --limit-files $TT_CAP | $(TZ=America/Chicago date +'%m-%d %H:%M %Z') ==="
       stop_clusters
       apptainer exec "${BINDS[@]}" "$IMG" bash "$WORKDIR/run_inside_v30.sh" "$CFG" "$OUT" "$TT" "$OPTS" "$SCALEOUT" "$TT_CAP" "$YEAR"
       stop_clusters

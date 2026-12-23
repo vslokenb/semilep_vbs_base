@@ -25,7 +25,8 @@ STAGES=${1:-"main stitch"}
 # (7.34 M events = 22 files of the 2023 skim). --limit-files is global to an invocation: use it only when every missing
 # group is heavy MC. Empty = no cap (required for final processing).
 LIMIT_FILES_MAIN=${LIMIT_FILES_MAIN:-}; LIMIT_FILES_STITCH=${LIMIT_FILES_STITCH:-}
-YEAR=2023_preBPix
+YEAR=${PLAN_YEAR:-2023_preBPix}   # 2026-12-17: PLAN_YEAR=2023_postBPix for the postBPix stages
+export PLAN_YEAR=$YEAR
 cd "$J"; mkdir -p "$P/logs/planned"
 
 stop_own_cluster() { timeout 150 "$PY" -c "
@@ -34,6 +35,18 @@ g=Gateway()
 for c in g.list_clusters():
     try: g.connect(c.name).shutdown()
     except Exception: pass" >/dev/null 2>&1; }
+wait_no_cluster() {  # 2026-12-23: the gateway allows 1 cluster per user and a stopped cluster takes minutes to disappear;
+  # a submit before it is gone fails within seconds ("You may only have 1 active Dask Gateway cluster(s)"). Wait up to 15 min,
+  # force-stopping leftovers after 3 min.
+  for i in $(seq 1 30); do
+    local N; N=$(timeout 120 "$PY" -c "
+from dask_gateway import Gateway
+print(len(Gateway().list_clusters()))" 2>/dev/null)
+    [ "$N" = "0" ] && return 0
+    [ $i -gt 6 ] && stop_own_cluster
+    sleep 30
+  done
+  echo "    WARNING: a Dask cluster is still listed after 15 min"; }
 killtree() { for c in $(pgrep -P $1); do killtree $c; done; kill $1 2>/dev/null; }
 
 for STAGE in $STAGES; do
@@ -46,6 +59,22 @@ for STAGE in $STAGES; do
     stitch_v2)              CFG=config_semilep_evaluateMC_2023_preBPix_v2_blinded_stitch.py; OUT=output_semilep_v2_stitch_2023_preBPix ;;
     invert_v2)              CFG=config_invertlepton_2023_preBPix_v2.py;        OUT=output_invertlepton_v2_2023_preBPix ;;
     invert_v2_stitch)       CFG=config_invertlepton_2023_preBPix_v2_stitch.py; OUT=output_invertlepton_v2_stitch_2023_preBPix ;;
+    main_v2_full)           CFG=config_semilep_evaluateMC_2023_preBPix_v2_blinded_fullvar.py;         OUT=output_semilep_v2full_2023_preBPix ;;
+    stitch_v2_full)         CFG=config_semilep_evaluateMC_2023_preBPix_v2_blinded_fullvar_stitch.py;  OUT=output_semilep_v2full_stitch_2023_preBPix ;;
+    main_v2_full_post)      CFG=config_semilep_evaluateMC_2023_postBPix_v2_blinded_fullvar.py;        OUT=output_semilep_v2full_2023_postBPix ;;
+    stitch_v2_full_post)    CFG=config_semilep_evaluateMC_2023_postBPix_v2_blinded_fullvar_stitch.py; OUT=output_semilep_v2full_stitch_2023_postBPix ;;
+    main_v2_post)           CFG=config_semilep_evaluateMC_2023_postBPix_v2_blinded.py;        OUT=output_semilep_v2_2023_postBPix ;;
+    stitch_v2_post)         CFG=config_semilep_evaluateMC_2023_postBPix_v2_blinded_stitch.py; OUT=output_semilep_v2_stitch_2023_postBPix ;;
+    invert_v2_post)         CFG=config_invertlepton_2023_postBPix_v2.py;        OUT=output_invertlepton_v2_2023_postBPix ;;
+    invert_v2_post_stitch)  CFG=config_invertlepton_2023_postBPix_v2_stitch.py; OUT=output_invertlepton_v2_stitch_2023_postBPix ;;
+    main_v2_full_j50eta13)   CFG=config_semilep_evaluateMC_2023_preBPix_v2_blinded_fullvar_j50eta13.py;        OUT=output_semilep_v2full_j50eta13_2023_preBPix ;;
+    stitch_v2_full_j50eta13) CFG=config_semilep_evaluateMC_2023_preBPix_v2_blinded_fullvar_j50eta13_stitch.py; OUT=output_semilep_v2full_j50eta13_stitch_2023_preBPix ;;
+    invert_v2_j50eta13)        CFG=config_invertlepton_2023_preBPix_v2_j50eta13.py;        OUT=output_invertlepton_v2_j50eta13_2023_preBPix ;;
+    invert_v2_stitch_j50eta13) CFG=config_invertlepton_2023_preBPix_v2_j50eta13_stitch.py; OUT=output_invertlepton_v2_j50eta13_stitch_2023_preBPix ;;
+    vr_tight)               CFG=config_QCD_VR_2023_preBPix_v2.py;                    OUT=output_QCD_VR_tight_2023_preBPix ;;
+    vr_tight_stitch)        CFG=config_QCD_VR_2023_preBPix_v2_stitch.py;             OUT=output_QCD_VR_tight_stitch_2023_preBPix ;;
+    vr_invert)              CFG=config_QCD_VR_invertlepton_2023_preBPix_v2.py;        OUT=output_QCD_VR_invert_2023_preBPix ;;
+    vr_invert_stitch)       CFG=config_QCD_VR_invertlepton_2023_preBPix_v2_stitch.py; OUT=output_QCD_VR_invert_stitch_2023_preBPix ;;
     *) echo "unknown stage $STAGE"; exit 2 ;;
   esac
   OPTS=$P/run_options_planned_${STAGE}_2023preBPix.yaml
@@ -81,6 +110,7 @@ PY
     [ -n "$LIM" ] && grep "^  c01_g" "$PASSOPTS" | sed "s/[: ]//g" | while read g; do echo "$g limit-files $LIM $(TZ=America/Chicago date +%F)" >> "$OUT/CAPPED_GROUPS_PRELIMINARY.txt"; done
     echo "=== $STAGE pass $PASS | $NG groups | $N workers | limit-files ${LIM:-none} | $(TZ=America/Chicago date +'%F %T %Z') -> $L"
     bash "$WS/sync_gateway_opts.sh" "$PASSOPTS" >/dev/null
+    wait_no_cluster
     apptainer exec "${BINDS[@]}" "$IMG" bash "$P/run_planned_inside.sh" "$CFG" "$OUT" "$PASSOPTS" "$N" "$SAMPLES" "$LIM" > "$L" 2>&1 &
     RP=$!; T0=$(date +%s); STATUS=""; SEEN=""
     while kill -0 $RP 2>/dev/null; do

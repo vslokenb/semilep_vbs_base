@@ -1,0 +1,91 @@
+# PocketCoffea's dask@purdue-af defaults still point at the OLD gateway
+# hostnames (dask-gateway-k8s... / traefik-dask-gateway-k8s...), which no
+# longer resolve -> ClientConnectorDNSError at cluster creation. The current
+# names are in DASK_GATEWAY__ADDRESS / DASK_GATEWAY__PROXY_ADDRESS, but the
+# executor reads run_options, not the env, so they must be overridden here.
+gateway-address: "http://traefik-dask-gateway.geddes.rcac.purdue.edu"
+gateway-proxy-address: "traefik-dask-gateway.geddes.rcac.purdue.edu:8786"
+queue: workday
+# v30: config_validation / config_inverted, 2018, histogram-only (no ColOut).
+# worker can strand (v28: 8 cores/worker caused repeated KilledWorker on ttbar).
+# 50w x 2c = 100 cores, 3200 GiB is NOT requested -- large memory asks sat
+# PENDING and were never scheduled, so 24 GiB/worker (12 GB/core) is used.
+mem-per-worker: 8   # 2026-12-14 18:45 CST, user: 8 GB (10 GB placed only ~60 of 150 workers)
+scaleout: 150   # planner (dask_planner_bundle), user 2026-12-10: one cluster, push FNAL EOS
+cores-per-worker: 1
+chunksize: 15000   # pass 0; retry passes use 7500 (set by run_planned.sh)
+# merge 4 results at a time instead of the default 20: the output reducer
+# OOM-killed a worker at 99% with columnar ColOut arrays attached.
+tree-reduction: 4
+# See custom_semilep_heavy.yaml: default 10 makes coffea silently resubmit the
+# whole computation on an intermittent scheduler-connection-lost.
+retries: 3
+adaptive: false
+skip-bad-files: false
+custom-setup-commands:
+  - echo $HOME
+  - source /usr/local/etc/profile.d/conda.sh
+  - conda activate /work/users/vsloken-fnal/envs/my-env
+  - export PATH="/work/users/vsloken-fnal/envs/my-env/bin:$PATH"
+  - export PYTHONPATH='/work/users/vsloken-fnal/latest_poco/PocketCoffea'
+  - echo $PYTHONPATH
+  - export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
+local-virtualenv: false
+
+# group-samples from the main plan: 2023 POSTBPIX main_v2_post, UNCAPPED (all 20 groups)
+group-samples:
+  c01_g16:
+  - EGamma0
+  c01_g17:
+  - EGamma1
+  c01_g18:
+  - Muon1
+  c01_g19:
+  - Muon0
+  c01_g15:
+  - TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+  - TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+  - WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8
+  c01_g12:
+  - WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g11:
+  - WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g09:
+  - WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g10:
+  - WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g14:
+  - DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  - VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8
+  c01_g13:
+  - WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  - WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g20:
+  - DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  - TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8
+  - TBbartoLplusNuBbar-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8
+  - TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+  - TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8
+  - TbarBtoLminusNuB-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8
+  - TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+  - WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  - WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8
+  - WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8
+  - WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  - ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8
+  c01_g08:
+  - WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g07:
+  - WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g06:
+  - TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8
+  c01_g05:
+  - WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g04:
+  - WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g03:
+  - DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g02:
+  - TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8
+  c01_g01:
+  - DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8

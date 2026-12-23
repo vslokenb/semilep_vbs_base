@@ -1,0 +1,11 @@
+b-tag fixed-WP SF effect: MC yield WITH / WITHOUT sf_btag_fixedwp (1 file per sample, nominal)
+
+preBPix:    baseline resolved_muW resolved_eW boosted_muW  boosted_eW resolved_muT resolved_eT boosted_muT  boosted_eT
+  DYto2L-2Jets_MLL-50_2J_Tun       0.963       0.625       0.654       0.922       0.897       3.676       0.880         nan       0.744
+  TTtoLNu2Q_TuneCP5_13p6TeV_       0.986       0.864       0.882       0.892       0.908       0.956       0.964       0.967       0.974
+  WtoLNu-2Jets_PTLNu-100to20       1.000       0.836       0.847       0.869       1.002       0.882       0.943       1.178         nan
+
+postBPix:    baseline resolved_muW resolved_eW boosted_muW  boosted_eW resolved_muT resolved_eT boosted_muT  boosted_eT
+  DYto2L-2Jets_MLL-50_2J_Tun       0.970       0.764       0.742       0.903       0.919       0.189       0.801       0.873         nan
+  TTtoLNu2Q_TuneCP5_13p6TeV_       0.990       0.922       0.912       0.958       0.953       0.946       0.947       0.941       0.955
+  WtoLNu-2Jets_PTLNu-100to20       0.998       0.876       0.872       0.870       0.944       0.852       1.134         nan       0.858

@@ -1,0 +1,87 @@
+# 2026-12-17, user: inverted 2023 plots WITHOUT sample grouping; short labels + one distinct colour per sample (tab20+tab20b)
+plotting_style:
+  categorical_axes_data:
+    year: years
+    cat: categories
+    variation: variations
+  print_info:
+    category: true
+    year: true
+  fontsize_legend: 8
+  samples_groups:
+    DY: []
+    WJets: []
+    SingleTop: []
+    TW: []
+    Diboson-tribson: []
+    VGamma-VBF: []
+    WW_VBS: []
+    WZ_VBS: []
+  labels_mc:
+    DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: DY MLL-10to50
+    DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: DY MLL-50_0J
+    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: DY MLL-50_1J
+    DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: DY MLL-50_2J
+    TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8: TBbarQ_t-channel
+    TBbartoLplusNuBbar-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8: TBbartoLplusNuBbar-s-channel
+    TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: TTto2L2Nu
+    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: TTtoLNu2Q
+    TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: TWminusto2L2Nu
+    TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: TWminustoLNu2Q
+    TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8: TbarBQ_t-channel
+    TbarBtoLminusNuB-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8: TbarBtoLminusNuB-s-channel
+    TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: TbarWplusto2L2Nu
+    TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: TbarWplustoLNu2Q
+    VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8: VBFtoLNu
+    WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: WGtoLNuG-1Jets
+    WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8: WWW_4F
+    WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8: WWZ_4F
+    WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8: WZZ
+    WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W 0J
+    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W 1J
+    WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W 2J
+    WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT100to200_1J
+    WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT100to200_2J
+    WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT200to400_1J
+    WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT200to400_2J
+    WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT400to600_1J
+    WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT400to600_2J
+    WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT40to100_1J
+    WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT40to100_2J
+    WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT600_1J
+    WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: W pT600_2J
+    ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8: ZZZ
+  colors_mc:
+    DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#1f77b4'
+    DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#aec7e8'
+    DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#ff7f0e'
+    DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#ffbb78'
+    TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8: '#2ca02c'
+    TBbartoLplusNuBbar-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8: '#98df8a'
+    TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: '#d62728'
+    TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: '#ff9896'
+    TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: '#9467bd'
+    TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: '#c5b0d5'
+    TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8: '#8c564b'
+    TbarBtoLminusNuB-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8: '#c49c94'
+    TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8: '#e377c2'
+    TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8: '#f7b6d2'
+    VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8: '#7f7f7f'
+    WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#c7c7c7'
+    WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8: '#bcbd22'
+    WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8: '#dbdb8d'
+    WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8: '#17becf'
+    WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#9edae5'
+    WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#393b79'
+    WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#5254a3'
+    WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#6b6ecf'
+    WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#9c9ede'
+    WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#637939'
+    WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#8ca252'
+    WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#b5cf6b'
+    WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#cedb9c'
+    WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#8c6d31'
+    WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#bd9e39'
+    WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#e7ba52'
+    WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8: '#e7cb94'
+    ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8: '#843c39'

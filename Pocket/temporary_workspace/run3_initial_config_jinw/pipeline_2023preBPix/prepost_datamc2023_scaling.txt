@@ -1,0 +1,25 @@
+datamc2023 (W-like selection, skimmed). preBPix scaled by lumi ratio 0.5390 (9.68/17.96) vs actual postBPix
+
+cat         | data pre x LR  data post post/(pre x LR) |  MC pre x LR    MC post post/(pre x LR) | d/MC pre d/MC post
+baseline    |      11836732   11546350           0.975 |     11913415   11897577           0.999 |    0.994     0.970
+mu_channel  |       6706656    6648622           0.991 |      7255698    7321187           1.009 |    0.924     0.908
+el_channel  |       4967802    4744690           0.955 |      4657718    4576390           0.983 |    1.067     1.037
+
+per MC sample, baseline: postBPix / (preBPix x LR)
+   WtoLNu-2Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8            pre x LR     8384528  post     8373575  ratio 0.999
+   TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8                     pre x LR     1586978  post     1578316  ratio 0.995
+   DYto2L-2Jets_MLL-50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8     pre x LR      891655  post      897642  ratio 1.007
+   TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8                     pre x LR      456263  post      454638  ratio 0.996
+   TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8  pre x LR      104927  post      104993  ratio 1.001
+   WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8          pre x LR       88121  post       89294  ratio 1.013
+   VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8                    pre x LR       81756  post       81601  ratio 0.998
+   DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8 pre x LR       76801  post       76017  ratio 0.990
+   TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8                pre x LR       72532  post       72213  ratio 0.996
+   TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8              pre x LR       72519  post       72067  ratio 0.994
+   TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8  pre x LR       64048  post       64101  ratio 1.001
+   TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8              pre x LR       16134  post       16038  ratio 0.994
+   TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8                pre x LR       16075  post       16006  ratio 0.996
+   WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8              pre x LR         589  post         590  ratio 1.002
+   WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8                      pre x LR         392  post         389  ratio 0.993
+   WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8                         pre x LR          88  post          87  ratio 0.991
+   ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8                         pre x LR          10  post          10  ratio 0.992

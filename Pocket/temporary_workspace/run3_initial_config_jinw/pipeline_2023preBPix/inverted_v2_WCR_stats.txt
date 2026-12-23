@@ -1,0 +1,63 @@
+Inverted region (loose-not-tight, x FR/(1-FR)), 2023 preBPix v2, before subtraction
+per category: raw = unweighted events, w = weighted yield, Neff = sumw^2/sumw2 (effective MC stats)
+
+sample                                                                   resolved_mu_WCR                resolved_e_WCR                boosted_mu_WCR                 boosted_e_WCR
+DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythi       23      19.8        2         16      12.9        2          3       6.6        3          1       0.6        1  
+DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia      165      69.3       59        323      87.7      100          1       0.1        1          1       0.1        1  
+DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia      287      43.5       28        573      39.0       44          2       0.5        2          2       0.1        2  
+DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia     1065      71.6       70       2016      66.0      106         41       4.5        4         67       3.2        4  
+EGamma0                                                          41      69.9       38       4179    4134.4     3377          5       6.7        5        139     161.9      104  
+EGamma1                                                          43      68.4       39       4389    4419.5     3499          5       6.5        5        130     141.8      101  
+Muon0                                                          2605    3854.3     2334          0       0.0      nan        107     178.8      100          0       0.0      nan  
+Muon1                                                          2596    3860.5     2319          0       0.0      nan         93     155.6       83          0       0.0      nan  
+TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia       28      16.8       21         12       4.8        7          0       0.0      nan          2       0.6        2  
+TBbartoLplusNuBbar-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-        5      -0.1        0          8       0.1        2          1       0.0        1          0       0.0      nan  
+TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8                        370      18.8      201        288      12.5      125         88       4.9       52         44       1.6       22  
+TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8                       2327     158.3     1258       1557      94.7      653        691      48.1      369        345      21.3      155  
+TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8                    24       0.5       13         24       0.4       14          2       0.0        2          2       0.0        1  
+TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8                    92       5.2       54         62       2.4       32         16       0.6       10          9       0.3        5  
+TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia       10       8.4        7          2       1.4        2          1       0.4        1          0       0.0      nan  
+TbarBtoLminusNuB-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-py        8       0.3        5          2       0.0        1          0       0.0      nan          0       0.0      nan  
+TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8                  19       0.5       12         17       0.3        9          4       0.1        3          4       0.1        2  
+TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8                  87       3.4       46         71       3.0       27         15       0.7        6         10       0.5        5  
+VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8                       380      18.3      207        305      12.9      122         39       1.9       23         25       1.5       13  
+WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8              39      59.6       10         10      14.2        4          0       0.0      nan          1       0.2        1  
+WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8                  36       0.2       17         30       0.2       15          3       0.0        2          4       0.0        3  
+WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8                         103       0.2       53         68       0.1       23         11       0.0        7         22       0.0       11  
+WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8                             71       0.0       26         61       0.0       25         15       0.0        9          5       0.0        2  
+WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8            608    1900.2      209        453     852.7      159         10      29.4        4          5       2.3        1  
+WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8            326     224.4       34        278     113.6       27          7       4.0        2          3      -2.1        1  
+WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8            660     282.6       37        485     155.5       46         11       6.9        1          9       0.7        0  
+WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXF      250      29.1       43        304      35.5       30          6       1.5        4          7       1.4        1  
+WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXF     2038     289.2      164       2120     207.6      146        115      12.8        7        129      17.0       19  
+WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXF       26       0.7        3         37       0.2        0          0       0.0      nan          1      -0.0        1  
+WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXF     1992      72.6      174       2052      54.3      131        271      12.1       26        236      10.2       34  
+WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXF        5       0.0        4          6       0.0        2          0       0.0      nan          0       0.0      nan  
+WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXF      961       7.4      107        882       4.0       36        289       2.4       49        222       1.8       27  
+WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX      653     415.1       96        611     264.4       63          8      -4.9        1          7       3.2        5  
+WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX     2093     480.0      125       1931     272.5       93         60      12.0        3         60      -0.6        0  
+WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pyt        3       0.0        0          7       0.0        4          1       0.0        1          0       0.0      nan  
+WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pyt     1092       1.0       77        733       0.7       37        449       0.6       67        302       0.3       24  
+ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8                              4       0.0        3         17       0.0        1          1       0.0        1          3       0.0        3  
+
+Totals (data vs prompt MC to be subtracted), largest MC contributors and their Neff:
+  resolved_mu_WCR  data    7853 | prompt MC  4197.0 +- 161.1 (3.8% stat) = 53% of data | nonp =  3656.0
+        WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-  1900.2  Neff    209  (7% rel stat)
+        WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV   480.0  Neff    125  (9% rel stat)
+        WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV   415.1  Neff     96  (10% rel stat)
+        WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6Te   289.2  Neff    164  (8% rel stat)
+  resolved_e_WCR   data    8554 | prompt MC  2313.4 +-  90.4 (3.9% stat) = 27% of data | nonp =  6240.5
+        WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-   852.7  Neff    159  (8% rel stat)
+        WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV   272.5  Neff     93  (10% rel stat)
+        WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV   264.4  Neff     63  (13% rel stat)
+        WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6Te   207.6  Neff    146  (8% rel stat)
+  boosted_mu_WCR   data     348 | prompt MC   145.2 +-  19.0 (13.1% stat) = 42% of data | nonp =   202.4
+        TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8         48.1  Neff    369  (5% rel stat)
+        WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-    29.4  Neff      4  (49% rel stat)
+        WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6Te    12.8  Neff      7  (39% rel stat)
+        WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6Te    12.1  Neff     26  (19% rel stat)
+  boosted_e_WCR    data     304 | prompt MC    64.3 +-   9.0 (13.9% stat) = 21% of data | nonp =   239.3
+        TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8         21.3  Neff    155  (8% rel stat)
+        WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6Te    17.0  Neff     19  (23% rel stat)
+        WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6Te    10.2  Neff     34  (17% rel stat)
+        WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV     3.2  Neff      5  (47% rel stat)

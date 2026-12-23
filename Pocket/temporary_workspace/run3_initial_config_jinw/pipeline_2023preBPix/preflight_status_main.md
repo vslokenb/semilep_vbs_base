@@ -1,8 +1,8 @@
-# Preflight 2023_preBPix stage=main  (2026-12-16 12:06)
+# Preflight 2023_preBPix stage=main  (2026-12-22 16:20)
 
 | level | check | status | detail |
 |---|---|---|---|
-| BLOCKER | VOMS proxy on /work (worker-visible) | PASS | 151.2 h left (/work/users/vsloken-fnal/x509up_u2070155) |
+| BLOCKER | VOMS proxy on /work (worker-visible) | PASS | 143.7 h left (/work/users/vsloken-fnal/x509up_u2070155) |
 | BLOCKER | PocketCoffea fork has get_jersmear_SFunc (2023 JER SF format) | PASS | /work/users/vsloken-fnal/latest_poco/PocketCoffea/pocket_coffea |
 | BLOCKER | PocketCoffea fork: weights_run3.SF_ele_trigger importable | PASS |  |
 | BLOCKER | PocketCoffea fork: get_JetVetoMap | PASS |  |

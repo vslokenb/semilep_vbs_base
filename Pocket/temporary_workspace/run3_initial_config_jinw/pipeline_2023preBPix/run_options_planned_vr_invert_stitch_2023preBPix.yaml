@@ -1,0 +1,40 @@
+# PocketCoffea's dask@purdue-af defaults still point at the OLD gateway
+# hostnames (dask-gateway-k8s... / traefik-dask-gateway-k8s...), which no
+# longer resolve -> ClientConnectorDNSError at cluster creation. The current
+# names are in DASK_GATEWAY__ADDRESS / DASK_GATEWAY__PROXY_ADDRESS, but the
+# executor reads run_options, not the env, so they must be overridden here.
+gateway-address: "http://traefik-dask-gateway.geddes.rcac.purdue.edu"
+gateway-proxy-address: "traefik-dask-gateway.geddes.rcac.purdue.edu:8786"
+queue: workday
+# v30: config_validation / config_inverted, 2018, histogram-only (no ColOut).
+# worker can strand (v28: 8 cores/worker caused repeated KilledWorker on ttbar).
+# 50w x 2c = 100 cores, 3200 GiB is NOT requested -- large memory asks sat
+# PENDING and were never scheduled, so 24 GiB/worker (12 GB/core) is used.
+mem-per-worker: 8   # 2026-12-14 18:45 CST, user: 8 GB (10 GB placed only ~60 of 150 workers)
+scaleout: 150   # planner (dask_planner_bundle), user 2026-12-10: one cluster, push FNAL EOS
+cores-per-worker: 1
+chunksize: 15000   # user 2026-12-10: reduce marginally (more tasks per dataset with full variations)
+# merge 4 results at a time instead of the default 20: the output reducer
+# OOM-killed a worker at 99% with columnar ColOut arrays attached.
+tree-reduction: 4
+# See custom_semilep_heavy.yaml: default 10 makes coffea silently resubmit the
+# whole computation on an intermittent scheduler-connection-lost.
+retries: 3
+adaptive: false
+skip-bad-files: false
+custom-setup-commands:
+  - echo $HOME
+  - source /usr/local/etc/profile.d/conda.sh
+  - conda activate /work/users/vsloken-fnal/envs/my-env
+  - export PATH="/work/users/vsloken-fnal/envs/my-env/bin:$PATH"
+  - export PYTHONPATH='/work/users/vsloken-fnal/latest_poco/PocketCoffea'
+  - echo $PYTHONPATH
+  - export LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
+local-virtualenv: false
+
+# group-samples from the main plan: QCD VR (vr_invert) stitch, UNCAPPED
+group-samples:
+  c01_g02:
+  - WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8
+  c01_g01:
+  - WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8

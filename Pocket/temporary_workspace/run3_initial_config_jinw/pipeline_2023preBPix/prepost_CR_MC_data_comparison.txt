@@ -1,0 +1,16 @@
+2023 CR yields: preBPix scaled to postBPix lumi (x0.5390) vs actual postBPix (nominal weights, no nonprompt)
+
+category           |  MC pre*LR   MC post post/pre | data pre*LR data post post/pre | d/MC pre d/MC post
+resolved_mu_WCR    |       7543      7910    1.049 |       11468     12640    1.102 |    1.520     1.598
+resolved_e_WCR     |       5192      5448    1.049 |        9904     10511    1.061 |    1.907     1.929
+boosted_mu_WCR     |        644       652    1.012 |         790       816    1.033 |    1.226     1.251
+boosted_e_WCR      |        467       500    1.072 |         681       724    1.063 |    1.460     1.448
+resolved_mu_TTCR   |      14793     14837    1.003 |       15808     16164    1.023 |    1.069     1.089
+resolved_e_TTCR    |      10368     10088    0.973 |       10981     10927    0.995 |    1.059     1.083
+boosted_mu_TTCR    |       1411      1398    0.991 |        1375      1311    0.954 |    0.974     0.938
+boosted_e_TTCR     |       1072      1033    0.963 |        1021       992    0.972 |    0.952     0.960
+
+MC post/(pre x LR) per main sample group, resolved_mu_WCR and resolved_mu_TTCR:
+  resolved_mu_WCR: W+jets 1.043  TT 1.096  DY 1.088  other 0.949
+  resolved_mu_TTCR: TT 1.005  tW 1.003  single t 1.039  W+jets 0.847
+  resolved_e_WCR: W+jets 1.039  TT 1.060  DY 1.169  other 0.925

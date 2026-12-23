@@ -1,0 +1,54 @@
+== 1 file(s) from output_semilep_v2full_2023_preBPix/output_all.coffea
+dataset                                                                    initial       skim     presel  sum_genweights
+DYto2L-2Jets_MLL-10to50_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preB      499153     475566      82152       7.021e+12
+DYto2L-2Jets_MLL-50_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBP     5224752    5078503     102809       1.231e+12
+DYto2L-2Jets_MLL-50_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBP    38187737   36987313    1787985       8.471e+11
+DYto2L-2Jets_MLL-50_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBP    57938251   55084306    9578043       4.182e+11
+EGamma0_2023_preBPix_EraC                                                 10667921   10046286    1967907             nan
+EGamma1_2023_preBPix_EraC                                                 10665482   10043252    1967959             nan
+Muon0_2023_preBPix_EraC                                                    8996046    8496587    2740398             nan
+Muon1_2023_preBPix_EraC                                                    8997291    8497455    2743244             nan
+TBbarQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8_2023_preBP      409423     388747     212173       7.204e+08
+TBbartoLplusNuBbar-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8_2023      419059     397285     217958       5.908e+06
+TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix                     24740288   23238703   10699009       3.878e+09
+TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix                     51983111   47948757   31405002       5.108e+10
+TWminusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix                 2165418    2058958     724407       1.894e+07
+TWminustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix                 3226279    3017496    1860620       3.473e+08
+TbarBQ_t-channel_4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8_2023_preBP      208142     197621     107848       2.182e+08
+TbarBtoLminusNuB-s-channel-4FS_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_p      265853     252221     139840       2.286e+06
+TbarWplusto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix               2143388    2037510     719762       1.877e+07
+TbarWplustoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8_2023_preBPix               3195578    2987952    1841927       3.443e+08
+VBFtoLNu_TuneCP5_13p6TeV_madgraph-pythia8_2023_preBPix                     3672782    3519167    1793380       7.758e+08
+WGtoLNuG-1Jets_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix            262512     252199      71363        1.35e+10
+WWW_4F_TuneCP5_13p6TeV_amcatnlo-madspin-pythia8_2023_preBPix                250349     234532     115566       2.179e+05
+WWZ_4F_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_preBPix                        868518     811056     370460        6.67e+05
+WZZ_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_preBPix                           685012     638864     245284       2.229e+05
+WtoLNu-2Jets_0J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix          1160231    1113100     140415       2.497e+13
+WtoLNu-2Jets_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix          7366896    7090241     435904       1.473e+13
+WtoLNu-2Jets_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_preBPix         33377527   31796237    4553414       4.999e+12
+WtoLNu-2Jets_PTLNu-100to200_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20     5552716    5350082    1524218       1.923e+11
+WtoLNu-2Jets_PTLNu-100to200_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20    27975516   26574980   16083565       2.357e+11
+WtoLNu-2Jets_PTLNu-200to400_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20     9672085    9415139     637805       3.528e+09
+WtoLNu-2Jets_PTLNu-200to400_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20    18972013   17968866   11029510       7.465e+09
+WtoLNu-2Jets_PTLNu-400to600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20     7140220    6947486     519423       8.426e+07
+WtoLNu-2Jets_PTLNu-400to600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_20     7283287    6881639    4414303       9.675e+07
+WtoLNu-2Jets_PTLNu-40to100_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_202     5533453    5323185    1202023       9.131e+12
+WtoLNu-2Jets_PTLNu-40to100_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_202    34002393   32411448   15156623       4.319e+12
+WtoLNu-2Jets_PTLNu-600_1J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_pr     7531690    7343923     577079       1.148e+07
+WtoLNu-2Jets_PTLNu-600_2J_TuneCP5_13p6TeV_amcatnloFXFX-pythia8_2023_pr     7550473    7134363    4747224       1.263e+07
+ZZZ_TuneCP5_13p6TeV_amcatnlo-pythia8_2023_preBPix                           517233     484718     110348       5.738e+04
+
+== weighted yields per category (data hidden in blinded categories)
+baseline             MC=   9431007.6  DY=721007.7  VBF-W=67052.4  VVV=970.9  W+jets=6389458.5  WGamma=74287.1  single-t=151570.5  tW=159089.4  ttbar=1867571.2   [data blinded]
+boosted_e            MC=      1054.7  DY=50.0  VBF-W=17.7  VVV=1.5  W+jets=495.5  WGamma=8.6  single-t=5.5  tW=29.0  ttbar=446.9   [data blinded]
+boosted_e_WCR        MC=       873.6  DY=51.8  VBF-W=20.2  VVV=0.5  W+jets=526.5  WGamma=7.1  single-t=8.3  tW=15.2  ttbar=244.0   DATA=1264  data/MC=1.447
+boosted_e_TTCR       MC=      1989.4  DY=3.3  VBF-W=2.5  VVV=0.2  W+jets=30.9  WGamma=2.1  single-t=15.0  tW=141.8  ttbar=1793.6   DATA=1895  data/MC=0.953
+resolved_e           MC=      4420.0  DY=263.5  VBF-W=35.9  VVV=2.6  W+jets=3107.0  WGamma=45.1  single-t=19.9  tW=53.4  ttbar=892.6   [data blinded]
+resolved_e_WCR       MC=      9683.7  DY=727.3  VBF-W=110.1  VVV=2.7  W+jets=7762.0  WGamma=71.9  single-t=56.3  tW=58.7  ttbar=894.6   DATA=18376  data/MC=1.898
+resolved_e_TTCR      MC=     19258.9  DY=78.8  VBF-W=14.5  VVV=0.8  W+jets=393.0  WGamma=5.4  single-t=490.9  tW=712.2  ttbar=17563.2   DATA=20376  data/MC=1.058
+boosted_mu           MC=      1399.1  DY=32.6  VBF-W=22.4  VVV=2.0  W+jets=700.7  WGamma=20.3  single-t=9.5  tW=36.9  ttbar=574.6   [data blinded]
+resolved_mu          MC=      6185.0  DY=208.1  VBF-W=47.7  VVV=3.8  W+jets=4528.6  WGamma=46.5  single-t=39.3  tW=77.0  ttbar=1233.9   [data blinded]
+resolved_mu_WCR      MC=     14007.2  DY=613.1  VBF-W=153.9  VVV=3.5  W+jets=11668.3  WGamma=181.9  single-t=77.3  tW=86.9  ttbar=1222.2   DATA=21288  data/MC=1.520
+resolved_mu_TTCR     MC=     27440.3  DY=57.5  VBF-W=18.0  VVV=0.9  W+jets=566.7  WGamma=6.7  single-t=896.9  tW=958.8  ttbar=24934.7   DATA=29346  data/MC=1.069
+boosted_mu_WCR       MC=      1195.3  DY=38.8  VBF-W=27.2  VVV=0.5  W+jets=767.1  WGamma=18.6  single-t=7.4  tW=20.4  ttbar=315.3   DATA=1466  data/MC=1.226
+boosted_mu_TTCR      MC=      2620.1  DY=1.8  VBF-W=2.5  VVV=0.2  W+jets=35.5  WGamma=0.0  single-t=26.2  tW=184.7  ttbar=2369.2   DATA=2552  data/MC=0.974

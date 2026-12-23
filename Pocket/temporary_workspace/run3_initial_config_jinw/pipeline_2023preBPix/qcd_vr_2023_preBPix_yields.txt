@@ -1,0 +1,8 @@
+2023 preBPix QCD VR (corr. DeepMET < 30, no mT cut, >=4j or >=2j+boosted): data vs prompt MC + nonprompt (inverted x FR)
+category                 data  prompt MC  nonprompt  NP stat  data/(MC+NP)  NP frac
+qcd_vr_incl_mu         306315   206728.6    74905.6     1.1%         1.088    26.6%
+qcd_vr_incl_e          314098   168255.1   121889.7     0.4%         1.083    42.0%
+qcd_vr_resolved_mu     294724   196359.1    73115.3     1.2%         1.094    27.1%
+qcd_vr_resolved_e      301302   159173.7   118421.5     0.4%         1.085    42.7%
+qcd_vr_boosted_mu       14546    12907.4     2129.7     7.0%         0.967    14.2%
+qcd_vr_boosted_e        15662    11211.4     3907.2     2.6%         1.036    25.8%

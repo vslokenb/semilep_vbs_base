@@ -308,3 +308,33 @@ MC is unaffected, so the loss is a data-only effect (cause not identified; the s
       plots_semilep_v2_2023_preBPix_CR{,_withnonp}/ (1240 png each). data/(MC+nonp) v2: WCR 1.206/1.156/1.054/1.143, TTCR 1.012/1.014/0.961/0.948
       (res mu/res e/boo mu/boo e) -- within 1% of v1 in resolved, boosted W CR 2-3% better (2024 WvsQCD/tau21 SFs).
       v2 BDT (resolved mu WCR): data/pred flat ~1.2 across the score, no shape trend.
+- [x] J5. 2026-12-16: postBPix FR MEASURED: config_nonprompt_2023_postBPix.py (YEAR/era D; unskimmed, global redirector -- XCache missed postBPix MC
+      after the outage), run_nonprompt_2023postBPix.sh (data full, prompt MC NONPROMPT_MC_MAX_FILES=30). 24/24 at 21:52 CST (Muon0/1 needed 3 attempts).
+      FR chain -> fr_2023_postBPix/ (fakerate, lepton_weights{,_contamination_up,_down}). vs preBPix: muon median ratio ~1.00, electron ~1.08.
+      params/fakelepton_weights_noiso_3j_2023.yaml "2023_postBPix" block now points to fr_2023_postBPix (was the preBPix FR).
+- [ ] J6. postBPix W/Z DeepMET check (chain_wzcheck_postbpix.sh, started 21:53 CST): corrPost (postBPix maps) + corrPre (preBPix maps) on postBPix
+      era D, unskimmed, leading bkgs (W 0/1/2J, DY, TT), MC 50 files; W/Z CR plots + overlay of uncorrected/postBPix-corr/preBPix-corr.
+- [x] J6 stopped 2026-12-17 ~11:00 CST (user: seen enough). corrPost complete (plots_W_Z_check_2023_postBPix_corrPost/), corrPre partial (8/13, unmerged).
+
+## K. 2023 preBPix QCD validation region + generic W/Z validation (user 2026-12-17)
+- [x] K1. VR = analysis preselection with mT cut removed, corrected DeepMET < 30, >=4 jets OR (>=2 jets + boosted W candidate); nonprompt as usual
+      (tight data vs prompt MC + inverted loose-not-tight x 2023 FR/(1-FR), prompt-MC subtraction), v2 setup. vr_cuts_2023.py (qcd_vr_presel,
+      categories qcd_vr_{incl,resolved,boosted}_{mu,e}); config_QCD_VR_2023_preBPix_v2.py (+_stitch), config_QCD_VR_invertlepton_2023_preBPix_v2.py
+      (+_stitch); no shape variations, uncapped, skimmed (as the application region). Smoke OK.
+- [x] K2. config_W_Z_check_2023_preBPix.py: generic preBPix W/Z validation (unskimmed, leading bkgs, MC 50 files, data full, all corrections,
+      preBPix DeepMET maps + uncorrected).
+- [ ] K3. chain_vr_wz_prebpix.sh launched ~11:25 CST: VR (4 stages) -> QCD_VR_2023_preBPix/ (merge, nonp template, withnonp) ->
+      plots_QCD_VR_2023_preBPix_withnonp/; then W/Z -> output_W_Z_check_2023_preBPix/ -> plots_W_Z_check_2023_preBPix/.
+- [x] K3 change 2026-12-17 12:30 CST (user): preBPix W/Z validation DROPPED (chain_vr_wz_prebpix.sh shell killed, its VR driver left running).
+## L. Full-variation CR rerun (user 2026-12-17): preBPix first (priority), then postBPix
+- [x] L1. config_semilep_evaluateMC_2023_{pre,post}BPix_v2_blinded_fullvar.py (+_stitch): v2 blinded config with ALL variations on every histogram
+      (JES regrouped/JER/AK8 + lepton scale/smearing + all weights); only the 100 PDF eigenvectors stay BDT-only. Variation lists per era
+      (pipeline_2023preBPix/fullvar_variation_list_<year>.txt, from the v2 smoke outputs; postBPix JES names carry _2023BPix). Uncapped.
+- [x] L2. Driver: run_planned.sh is PLAN_YEAR-aware; stages main_v2_full/stitch_v2_full (preBPix), main_v2_full_post/stitch_v2_full_post,
+      invert_v2_post/invert_v2_post_stitch (postBPix).
+- [ ] L3. chain_vr_post_fullvar.sh (launched ~12:45 CST): VR post+plots -> preBPix fullvar (gated on smoke_v2full) -> post (merge, yields,
+      v2 nonprompt, plots_semilep_v2full_2023_preBPix_CR{,_withnonp}) -> postBPix inverted + fullvar -> post (plots_semilep_v2full_2023_postBPix_CR{,_withnonp}).
+- [x] K3 VR DONE 2026-12-17 15:16 CST: QCD_VR_2023_preBPix/{output_all_tight, nonp_vr_2023_preBPix, output_all_withnonp}.coffea,
+      plots_QCD_VR_2023_preBPix_withnonp/ (930 png, 6 cats), yields pipeline_2023preBPix/qcd_vr_2023_preBPix_yields.txt.
+      data/(MC+NP): incl mu 1.088, incl e 1.083, resolved mu 1.094, resolved e 1.085, boosted mu 0.967, boosted e 1.036.
+      NP fraction 27% (mu) / 42% (e) resolved. Ratio rises with mT (e resolved: ~1.03 at low mT -> ~1.2 at 120+ GeV).

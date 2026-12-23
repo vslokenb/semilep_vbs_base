@@ -8,7 +8,7 @@ export PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREA
 cd /work/users/vsloken-fnal/semilep_vbs_base/Pocket/temporary_workspace/run3_initial_config_jinw
 echo "PocketCoffea: $PYTHONPATH ($(git -C $PYTHONPATH log -1 --format='%h %ad' --date=short 2>/dev/null))"
 ARGS=(--cfg "$1" -o "$2" -e dask@purdue-af --custom-run-options "$3" --process-separately
-      --scaleout "$4" --filter-years 2023_preBPix --filter-samples "$5")
+      --scaleout "$4" --filter-years "${PLAN_YEAR:-2023_preBPix}" --filter-samples "$5")
 [ -n "${6:-}" ] && ARGS+=(--limit-files "$6")
 echo "pocket-coffea run ${ARGS[*]}"
 pocket-coffea run "${ARGS[@]}"
